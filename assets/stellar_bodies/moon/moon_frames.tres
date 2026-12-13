@@ -1,0 +1,250 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://wja61nj5sf6r"]
+
+[ext_resource type="Texture2D" uid="uid://c0fkccji1wni" path="res://assets/stellar_bodies/moon/frames/1.png" id="1_kspvc"]
+[ext_resource type="Texture2D" uid="uid://842mu1m3tttt" path="res://assets/stellar_bodies/moon/frames/2.png" id="2_ois2o"]
+[ext_resource type="Texture2D" uid="uid://ccu73m5agv2tj" path="res://assets/stellar_bodies/moon/frames/3.png" id="3_3b3sn"]
+[ext_resource type="Texture2D" uid="uid://bvotpyv83u17b" path="res://assets/stellar_bodies/moon/frames/4.png" id="4_gcrhq"]
+[ext_resource type="Texture2D" uid="uid://cuu8nun67x2f8" path="res://assets/stellar_bodies/moon/frames/5.png" id="5_kwqah"]
+[ext_resource type="Texture2D" uid="uid://d0srbpnjbq8bm" path="res://assets/stellar_bodies/moon/frames/6.png" id="6_70rxe"]
+[ext_resource type="Texture2D" uid="uid://cnvff5mtvng64" path="res://assets/stellar_bodies/moon/frames/7.png" id="7_a4j8c"]
+[ext_resource type="Texture2D" uid="uid://bl813tnd4q55q" path="res://assets/stellar_bodies/moon/frames/8.png" id="8_i057s"]
+[ext_resource type="Texture2D" uid="uid://3afvmn4gkmu6" path="res://assets/stellar_bodies/moon/frames/9.png" id="9_g6f2l"]
+[ext_resource type="Texture2D" uid="uid://cr46b1vlwyf08" path="res://assets/stellar_bodies/moon/frames/10.png" id="10_h7ge4"]
+[ext_resource type="Texture2D" uid="uid://b6ghkl01w7w1m" path="res://assets/stellar_bodies/moon/frames/11.png" id="11_vyfl7"]
+[ext_resource type="Texture2D" uid="uid://dt8p4h2jm6f6s" path="res://assets/stellar_bodies/moon/frames/12.png" id="12_yycie"]
+[ext_resource type="Texture2D" uid="uid://dissj5ufslp74" path="res://assets/stellar_bodies/moon/frames/13.png" id="13_4358l"]
+[ext_resource type="Texture2D" uid="uid://dfos7eerpw1xl" path="res://assets/stellar_bodies/moon/frames/14.png" id="14_chn7m"]
+[ext_resource type="Texture2D" uid="uid://buvqy78wpgcr" path="res://assets/stellar_bodies/moon/frames/15.png" id="15_4nrpb"]
+[ext_resource type="Texture2D" uid="uid://dvt4tro0g2iaq" path="res://assets/stellar_bodies/moon/frames/16.png" id="16_onrr8"]
+[ext_resource type="Texture2D" uid="uid://drjtou1dx36dj" path="res://assets/stellar_bodies/moon/frames/17.png" id="17_w61tm"]
+[ext_resource type="Texture2D" uid="uid://buq1najov2nxv" path="res://assets/stellar_bodies/moon/frames/18.png" id="18_tibg4"]
+[ext_resource type="Texture2D" uid="uid://mjncipj7bcfk" path="res://assets/stellar_bodies/moon/frames/19.png" id="19_yn7q2"]
+[ext_resource type="Texture2D" uid="uid://b16fgtfd5d5mp" path="res://assets/stellar_bodies/moon/frames/20.png" id="20_7gdel"]
+[ext_resource type="Texture2D" uid="uid://btnmpkv1rnj4j" path="res://assets/stellar_bodies/moon/frames/21.png" id="21_gsvb0"]
+[ext_resource type="Texture2D" uid="uid://dc6eo3ts77n6o" path="res://assets/stellar_bodies/moon/frames/22.png" id="22_j3u37"]
+[ext_resource type="Texture2D" uid="uid://bvnglm5xafbnw" path="res://assets/stellar_bodies/moon/frames/23.png" id="23_s475m"]
+[ext_resource type="Texture2D" uid="uid://55yqu7u18aan" path="res://assets/stellar_bodies/moon/frames/24.png" id="24_iegll"]
+[ext_resource type="Texture2D" uid="uid://bbgiyf8jgd7qj" path="res://assets/stellar_bodies/moon/frames/25.png" id="25_o1ip3"]
+[ext_resource type="Texture2D" uid="uid://bq88gy1klamjg" path="res://assets/stellar_bodies/moon/frames/26.png" id="26_f4teg"]
+[ext_resource type="Texture2D" uid="uid://cteva6qkj56yb" path="res://assets/stellar_bodies/moon/frames/27.png" id="27_yjq6e"]
+[ext_resource type="Texture2D" uid="uid://coruvaq2r7joa" path="res://assets/stellar_bodies/moon/frames/28.png" id="28_44qaa"]
+[ext_resource type="Texture2D" uid="uid://csmny4tep0cc0" path="res://assets/stellar_bodies/moon/frames/29.png" id="29_rvek6"]
+[ext_resource type="Texture2D" uid="uid://b6f7n40q4k3ep" path="res://assets/stellar_bodies/moon/frames/30.png" id="30_eq1m6"]
+[ext_resource type="Texture2D" uid="uid://c4hnlfaoiycos" path="res://assets/stellar_bodies/moon/frames/31.png" id="31_qfshm"]
+[ext_resource type="Texture2D" uid="uid://m3yy4dskp83m" path="res://assets/stellar_bodies/moon/frames/32.png" id="32_6u1u0"]
+[ext_resource type="Texture2D" uid="uid://bwso1lgdve1ah" path="res://assets/stellar_bodies/moon/frames/33.png" id="33_87tfm"]
+[ext_resource type="Texture2D" uid="uid://chl8p20e3olgf" path="res://assets/stellar_bodies/moon/frames/34.png" id="34_fn2kf"]
+[ext_resource type="Texture2D" uid="uid://rq77sxnlftgv" path="res://assets/stellar_bodies/moon/frames/35.png" id="35_sh55d"]
+[ext_resource type="Texture2D" uid="uid://eqh2roavtl4b" path="res://assets/stellar_bodies/moon/frames/36.png" id="36_aejm1"]
+[ext_resource type="Texture2D" uid="uid://ba06o5oggekfc" path="res://assets/stellar_bodies/moon/frames/37.png" id="37_lki0t"]
+[ext_resource type="Texture2D" uid="uid://b41sw13p5vdmf" path="res://assets/stellar_bodies/moon/frames/38.png" id="38_cqbe0"]
+[ext_resource type="Texture2D" uid="uid://w8hjys76lg3a" path="res://assets/stellar_bodies/moon/frames/39.png" id="39_ctftd"]
+[ext_resource type="Texture2D" uid="uid://nrbx6fihyurm" path="res://assets/stellar_bodies/moon/frames/40.png" id="40_3pgnp"]
+[ext_resource type="Texture2D" uid="uid://d2kyn0ox3rmr8" path="res://assets/stellar_bodies/moon/frames/41.png" id="41_jqorf"]
+[ext_resource type="Texture2D" uid="uid://s618w3aweo4o" path="res://assets/stellar_bodies/moon/frames/42.png" id="42_if8go"]
+[ext_resource type="Texture2D" uid="uid://cxdfyepa2cqly" path="res://assets/stellar_bodies/moon/frames/43.png" id="43_fg15d"]
+[ext_resource type="Texture2D" uid="uid://ck6xh3ggeunp6" path="res://assets/stellar_bodies/moon/frames/44.png" id="44_h2myo"]
+[ext_resource type="Texture2D" uid="uid://dqo6xpx2qs1xq" path="res://assets/stellar_bodies/moon/frames/45.png" id="45_esdge"]
+[ext_resource type="Texture2D" uid="uid://0obdjsiukrbk" path="res://assets/stellar_bodies/moon/frames/46.png" id="46_gl4ew"]
+[ext_resource type="Texture2D" uid="uid://hr0u4svwowvv" path="res://assets/stellar_bodies/moon/frames/47.png" id="47_ibhd6"]
+[ext_resource type="Texture2D" uid="uid://deh3xdompdy78" path="res://assets/stellar_bodies/moon/frames/48.png" id="48_8l7d1"]
+[ext_resource type="Texture2D" uid="uid://c02416jhge0d" path="res://assets/stellar_bodies/moon/frames/49.png" id="49_g24u0"]
+[ext_resource type="Texture2D" uid="uid://bp48r6qtyqqcx" path="res://assets/stellar_bodies/moon/frames/50.png" id="50_2oeic"]
+[ext_resource type="Texture2D" uid="uid://bfmthg7nci6um" path="res://assets/stellar_bodies/moon/frames/51.png" id="51_nvos3"]
+[ext_resource type="Texture2D" uid="uid://bydg234qkcf6i" path="res://assets/stellar_bodies/moon/frames/52.png" id="52_mwrg8"]
+[ext_resource type="Texture2D" uid="uid://bi7rklj5nts67" path="res://assets/stellar_bodies/moon/frames/53.png" id="53_eh1n4"]
+[ext_resource type="Texture2D" uid="uid://2d5l23f6flcm" path="res://assets/stellar_bodies/moon/frames/54.png" id="54_esygg"]
+[ext_resource type="Texture2D" uid="uid://cnef5e4t8qskx" path="res://assets/stellar_bodies/moon/frames/55.png" id="55_etbjt"]
+[ext_resource type="Texture2D" uid="uid://ctydsptim6n7f" path="res://assets/stellar_bodies/moon/frames/56.png" id="56_kkb37"]
+[ext_resource type="Texture2D" uid="uid://bp37nj1bbsxfh" path="res://assets/stellar_bodies/moon/frames/57.png" id="57_4oj1f"]
+[ext_resource type="Texture2D" uid="uid://bxniupxbry7if" path="res://assets/stellar_bodies/moon/frames/58.png" id="58_3xn5d"]
+[ext_resource type="Texture2D" uid="uid://dwx11f3ei23wk" path="res://assets/stellar_bodies/moon/frames/59.png" id="59_la6q4"]
+[ext_resource type="Texture2D" uid="uid://dwcnq8p3o1vxl" path="res://assets/stellar_bodies/moon/frames/60.png" id="60_4jeuc"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_kspvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ois2o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3b3sn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gcrhq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_kwqah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_70rxe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_a4j8c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_i057s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_g6f2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_h7ge4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vyfl7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yycie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_4358l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_chn7m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_4nrpb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_onrr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_w61tm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_tibg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_yn7q2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_7gdel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gsvb0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_j3u37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_s475m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_iegll")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_o1ip3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_f4teg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_yjq6e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_44qaa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_rvek6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eq1m6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_qfshm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_6u1u0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_87tfm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_fn2kf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_sh55d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_aejm1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_lki0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_cqbe0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_ctftd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_3pgnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_jqorf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_if8go")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_fg15d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_h2myo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_esdge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_gl4ew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ibhd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_8l7d1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_g24u0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_2oeic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_nvos3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_mwrg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_eh1n4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_esygg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_etbjt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_kkb37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_4oj1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_3xn5d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_la6q4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_4jeuc")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

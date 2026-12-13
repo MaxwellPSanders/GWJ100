@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bov76m2su267u"]
+
+[ext_resource type="SpriteFrames" uid="uid://wja61nj5sf6r" path="res://assets/stellar_bodies/moon/moon_frames.tres" id="1_qaiwb"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=15668670]
+texture_filter = 1
+sprite_frames = ExtResource("1_qaiwb")
+autoplay = "default"
+frame_progress = 0.3326289
