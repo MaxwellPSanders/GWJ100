@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://51nqba8453x3"]
+
+[ext_resource type="PackedScene" uid="uid://bnhiheun516ie" path="res://assets/stellar_bodies/earth/earth_sprite.tscn" id="1_qofhy"]
+[ext_resource type="Script" uid="uid://dt1dn5jxrhflu" path="res://bodies/earth/earth.gd" id="1_y0tny"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y0tny"]
+radius = 19.046114
+
+[node name="Ert" type="StaticBody2D" unique_id=1243277891]
+script = ExtResource("1_y0tny")
+
+[node name="AnimatedSprite2D" parent="." unique_id=15668670 instance=ExtResource("1_qofhy")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1713677671]
+shape = SubResource("CircleShape2D_y0tny")
