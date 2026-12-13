@@ -2,9 +2,8 @@
 
 [ext_resource type="SpriteFrames" uid="uid://fg1m7ksaum6k" path="res://assets/stellar_bodies/earth/earth_frames.tres" id="1_q2407"]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=15668670]
+[node name="EarthSprite" type="AnimatedSprite2D" unique_id=15668670]
 texture_filter = 1
 sprite_frames = ExtResource("1_q2407")
 animation = &"rotate"
 autoplay = "rotate"
-frame_progress = 0.6085763
