@@ -2,9 +2,10 @@
 
 [ext_resource type="SpriteFrames" uid="uid://cvjr2b40cmlsq" path="res://assets/stellar_bodies/fractured/fractured_frames.tres" id="1_feqf5"]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=15668670]
+[node name="FracturedSprite" type="AnimatedSprite2D" unique_id=15668670]
 texture_filter = 1
 sprite_frames = ExtResource("1_feqf5")
 animation = &"rotate"
 autoplay = "rotate"
-frame_progress = 0.5034399
+frame = 49
+frame_progress = 0.9847712

@@ -1,0 +1,307 @@
+[gd_scene format=3 uid="uid://38wh3s7vbm5j"]
+
+[ext_resource type="Texture2D" uid="uid://vahk4deh1hqj" path="res://assets/stellar_bodies/space_backgrounds/Red3.png" id="1_a42fl"]
+[ext_resource type="Script" uid="uid://b2myymg5p6mdg" path="res://UI/scenes/bg_scroll.gd" id="1_xnki4"]
+[ext_resource type="Texture2D" uid="uid://mub6yrmb5ksn" path="res://assets/stellar_bodies/space_backgrounds/YellowStars.png" id="2_0eype"]
+[ext_resource type="PackedScene" uid="uid://bnhiheun516ie" path="res://assets/stellar_bodies/earth/earth_sprite.tscn" id="4_eslsf"]
+[ext_resource type="Theme" uid="uid://e3vsuy7e3h8d" path="res://UI/UI_Theme.tres" id="4_mi3sl"]
+[ext_resource type="Script" uid="uid://ctlrd0i4f8v14" path="res://UI/scenes/moon_orbiter.gd" id="5_3yjjd"]
+[ext_resource type="PackedScene" uid="uid://bov76m2su267u" path="res://assets/stellar_bodies/moon/moon_sprite.tscn" id="5_6qo3m"]
+[ext_resource type="Texture2D" uid="uid://belukmedma4ss" path="res://assets/stellar_bodies/comet/comet1.png" id="8_rsuon"]
+[ext_resource type="Texture2D" uid="uid://bv0qmqa7e58q7" path="res://assets/stellar_bodies/comet/Comet2.png" id="9_6hs2c"]
+[ext_resource type="Texture2D" uid="uid://cpsgw844xa3bu" path="res://assets/stellar_bodies/comet/Comet3.png" id="10_kqgft"]
+[ext_resource type="Texture2D" uid="uid://bygcaaite8w6p" path="res://assets/stellar_bodies/comet/Comet4.png" id="11_e8wnu"]
+[ext_resource type="Texture2D" uid="uid://bihflxhjcagu0" path="res://assets/stellar_bodies/comet/Comet5.png" id="12_gvpag"]
+[ext_resource type="Texture2D" uid="uid://ci5ncaj02iaks" path="res://assets/stellar_bodies/comet/Comet6.png" id="13_byjbw"]
+[ext_resource type="Texture2D" uid="uid://q41vafrsusyh" path="res://assets/stellar_bodies/comet/Comet7.png" id="14_ufdd6"]
+[ext_resource type="Texture2D" uid="uid://b80e2bkl6fqf1" path="res://assets/stellar_bodies/comet/Comet8.png" id="15_c7tcs"]
+[ext_resource type="Texture2D" uid="uid://bdjm452y5smp" path="res://assets/stellar_bodies/earth/earth_spritesheet.png" id="16_hpbv3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ud3mo"]
+atlas = ExtResource("16_hpbv3")
+region = Rect2(400, 400, 40, 40)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_klviq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_rsuon")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6hs2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_kqgft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_e8wnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gvpag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_byjbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ufdd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_c7tcs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud3mo")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m4drb"]
+bg_color = Color(0, 0, 0, 0.6862745)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3yjjd"]
+
+[node name="MainMenu" type="Control" unique_id=1433545429]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="bg_scroll" type="Control" parent="." unique_id=101269486]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_right = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xnki4")
+
+[node name="fog" type="TextureRect" parent="bg_scroll" unique_id=1207987517]
+modulate = Color(0.54296875, 0.54296875, 0.54296875, 1)
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 31.111084
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.8272529, 3.8272529)
+texture = ExtResource("1_a42fl")
+expand_mode = 3
+
+[node name="fog2" type="TextureRect" parent="bg_scroll" unique_id=1629655133]
+modulate = Color(0.54296875, 0.54296875, 0.54296875, 1)
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4528.0
+offset_right = 4559.1113
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.8272529, 3.8272529)
+texture = ExtResource("1_a42fl")
+expand_mode = 3
+
+[node name="stars" type="TextureRect" parent="bg_scroll" unique_id=1900051507]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 31.111115
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.32474, 2.32474)
+texture = ExtResource("2_0eype")
+expand_mode = 3
+
+[node name="stars2" type="TextureRect" parent="bg_scroll" unique_id=1989496290]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2750.0002
+offset_right = 2781.1113
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.32474, 2.32474)
+texture = ExtResource("2_0eype")
+expand_mode = 3
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=568427725]
+texture_filter = 1
+position = Vector2(364.9999, 262)
+scale = Vector2(3.9442956, 3.9442956)
+sprite_frames = SubResource("SpriteFrames_klviq")
+autoplay = "default"
+frame_progress = 0.28863484
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1362163280]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 150
+theme_override_constants/margin_right = 576
+theme_override_constants/margin_bottom = 100
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=25468451]
+visible = false
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_m4drb")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=602925078]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 131
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/MarginContainer" unique_id=1909874528]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Title" type="RichTextLabel" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=2048005155]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 48
+bbcode_enabled = true
+text = "TITLE"
+fit_content = true
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=839120452]
+layout_mode = 2
+theme_override_constants/separation = 30
+theme_override_styles/separator = SubResource("StyleBoxEmpty_3yjjd")
+
+[node name="Button" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=253386697]
+layout_mode = 2
+theme = ExtResource("4_mi3sl")
+theme_override_font_sizes/font_size = 24
+text = "PLAY"
+flat = true
+alignment = 0
+
+[node name="EarthSprite" parent="." unique_id=15668670 instance=ExtResource("4_eslsf")]
+position = Vector2(910, 379)
+scale = Vector2(3.2330747, 3.2330747)
+
+[node name="MoonOrbiter" type="Node2D" parent="EarthSprite" unique_id=1930735008]
+scale = Vector2(0.30930308, 0.30930308)
+script = ExtResource("5_3yjjd")
+
+[node name="MoonSprite" parent="EarthSprite/MoonOrbiter" unique_id=126225372 instance=ExtResource("5_6qo3m")]
+position = Vector2(300, 0)
