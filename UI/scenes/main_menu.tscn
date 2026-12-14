@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://mub6yrmb5ksn" path="res://assets/stellar_bodies/space_backgrounds/YellowStars.png" id="2_0eype"]
 [ext_resource type="PackedScene" uid="uid://bnhiheun516ie" path="res://assets/stellar_bodies/earth/earth_sprite.tscn" id="4_eslsf"]
 [ext_resource type="Theme" uid="uid://e3vsuy7e3h8d" path="res://UI/UI_Theme.tres" id="4_mi3sl"]
-[ext_resource type="Script" uid="uid://ctlrd0i4f8v14" path="res://UI/scenes/moon_orbiter.gd" id="5_3yjjd"]
+[ext_resource type="Script" uid="uid://ctlrd0i4f8v14" path="res://UI/scenes/orbiter.gd" id="5_3yjjd"]
 [ext_resource type="PackedScene" uid="uid://bov76m2su267u" path="res://assets/stellar_bodies/moon/moon_sprite.tscn" id="5_6qo3m"]
 [ext_resource type="Texture2D" uid="uid://belukmedma4ss" path="res://assets/stellar_bodies/comet/comet1.png" id="8_rsuon"]
 [ext_resource type="Texture2D" uid="uid://bv0qmqa7e58q7" path="res://assets/stellar_bodies/comet/Comet2.png" id="9_6hs2c"]
@@ -244,7 +244,7 @@ position = Vector2(364.9999, 262)
 scale = Vector2(3.9442956, 3.9442956)
 sprite_frames = SubResource("SpriteFrames_klviq")
 autoplay = "default"
-frame_progress = 0.28863484
+frame_progress = 0.40938747
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1362163280]
 layout_mode = 1

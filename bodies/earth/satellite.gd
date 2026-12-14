@@ -1,0 +1,21 @@
+class_name Satellite extends Node2D
+
+@onready var sprite = $Sprite2D
+@onready var detection_area = $Area2D
+
+@export var detection_dir : Vector2
+
+var projectile : PackedScene = preload("res://bodies/earth/weapons/projectile.tscn")
+
+func _ready():
+	detection_area.rotate(detection_dir.angle())
+
+func _physics_process(delta):
+	sprite.rotation = -(self.global_position-self.get_parent().global_position).angle()
+
+func fire(dir : Vector2):
+	print("a")
+	var p = projectile.instantiate() as Projectile
+	p.global_position = self.global_position
+	self.get_parent().get_parent().add_sibling(p)
+	p.fire(dir)

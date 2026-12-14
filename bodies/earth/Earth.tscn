@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://bnhiheun516ie" path="res://assets/stellar_bodies/earth/earth_sprite.tscn" id="1_qofhy"]
 [ext_resource type="Script" uid="uid://dt1dn5jxrhflu" path="res://bodies/earth/earth.gd" id="1_y0tny"]
+[ext_resource type="Script" uid="uid://ctlrd0i4f8v14" path="res://UI/scenes/orbiter.gd" id="3_vcvmu"]
+[ext_resource type="PackedScene" uid="uid://gox665pei8t" path="res://bodies/earth/satellite.tscn" id="4_3n8pt"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y0tny"]
 radius = 19.046114
@@ -13,3 +15,24 @@ script = ExtResource("1_y0tny")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1713677671]
 shape = SubResource("CircleShape2D_y0tny")
+
+[node name="SatelliteOrbiter" type="Node2D" parent="." unique_id=502902791]
+scale = Vector2(0.30930308, 0.30930308)
+script = ExtResource("3_vcvmu")
+orbit_speed = 1.0
+billboard = false
+
+[node name="Satellite1" parent="SatelliteOrbiter" unique_id=1593315083 instance=ExtResource("4_3n8pt")]
+position = Vector2(75, 0)
+
+[node name="Satellite2" parent="SatelliteOrbiter" unique_id=26366182 instance=ExtResource("4_3n8pt")]
+position = Vector2(0, 75)
+detection_dir = Vector2(0, 1)
+
+[node name="Satellite3" parent="SatelliteOrbiter" unique_id=200453471 instance=ExtResource("4_3n8pt")]
+position = Vector2(-75, 0)
+detection_dir = Vector2(-1, 0)
+
+[node name="Satellite4" parent="SatelliteOrbiter" unique_id=918134962 instance=ExtResource("4_3n8pt")]
+position = Vector2(0, -75)
+detection_dir = Vector2(0, -1)

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://gox665pei8t"]
+
+[ext_resource type="Texture2D" uid="uid://baeb2igwotwv4" path="res://icon.svg" id="1_qoq6f"]
+[ext_resource type="Script" uid="uid://bek5ejahv6cyu" path="res://bodies/earth/satellite.gd" id="2_q2dy0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xpl88"]
+size = Vector2(10000, 20000)
+
+[node name="Satellite" type="Node2D" unique_id=1348453025]
+script = ExtResource("2_q2dy0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1593315083]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_qoq6f")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=198655085]
+scale = Vector2(0.1, 0.1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=793231897]
+position = Vector2(5000, 0)
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_xpl88")
