@@ -9,5 +9,4 @@
 position = Vector2(589, 298)
 scale = Vector2(2.935, 2.935)
 
-[node name="Ateroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
-position = Vector2(1015, 499)
+[node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]

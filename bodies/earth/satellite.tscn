@@ -6,8 +6,13 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xpl88"]
 size = Vector2(10000, 20000)
 
-[node name="Satellite" type="Node2D" unique_id=1348453025]
+[node name="Satellite" type="Node2D" unique_id=1348453025 node_paths=PackedStringArray("sights")]
 script = ExtResource("2_q2dy0")
+sights = NodePath("Line2D")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1191542530]
+scale = Vector2(0.09999999, 0.09999999)
+points = PackedVector2Array(0, 0, 0, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1593315083]
 scale = Vector2(0.1, 0.1)

@@ -6,11 +6,28 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_q6r6c"]
 radius = 18.027756
 
-[node name="Asteroid" type="StaticBody2D" unique_id=350408165]
+[sub_resource type="Curve" id="Curve_3cnn5"]
+_data = [Vector2(0, 0.97752815), 0.0, 0.0, 0, 0, Vector2(1, 0.29213488), 0.0, 0.25460678, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_y8dbd"]
+offsets = PackedFloat32Array(0, 0.83928573)
+colors = PackedColorArray(0.25521326, 0.50929475, 0.35339466, 1, 0, 0, 0, 0)
+
+[node name="Asteroid" type="StaticBody2D" unique_id=350408165 node_paths=PackedStringArray("Tracer")]
 script = ExtResource("2_gm5ib")
+Tracer = NodePath("Line2D")
 
 [node name="StaticBody2D" type="CollisionShape2D" parent="." unique_id=92568623]
 shape = SubResource("CircleShape2D_q6r6c")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1787941370]
 texture = ExtResource("1_p0ukn")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=412393652]
+z_index = -115
+width = 4.0
+width_curve = SubResource("Curve_3cnn5")
+default_color = Color(0.62531394, 0, 0.016417496, 1)
+gradient = SubResource("Gradient_y8dbd")
+antialiased = true
