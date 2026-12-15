@@ -23,7 +23,6 @@ func _physics_process(delta):
 	sprite.rotation = -(self.global_position-self.get_parent().global_position).angle()
 
 func fire(dir : Vector2):
-	#print("a")
 	var p = projectile.instantiate() as Projectile
 	p.global_position = self.global_position
 	self.get_parent().get_parent().add_sibling(p)

@@ -8,6 +8,7 @@
 [node name="Earth" parent="." unique_id=421072401 instance=ExtResource("1_0e48y")]
 position = Vector2(589, 298)
 scale = Vector2(2.935, 2.935)
+num_satellites = 539
 
 [node name="Ateroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
 position = Vector2(1015, 499)
