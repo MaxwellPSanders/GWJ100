@@ -6,16 +6,17 @@
 
 [node name="Node2D" type="Node2D" unique_id=894151698]
 
-[node name="GameInterface" parent="." unique_id=1433403699 instance=ExtResource("3_epypp")]
-scale = Vector2(2, 2)
-size_flags_horizontal = 22
-size_flags_vertical = 22
-
 [node name="Earth" parent="." unique_id=421072401 instance=ExtResource("1_0e48y")]
-num_satellites = 539
+num_satellites = 10
+sat_dist_from_earth = null
 
 [node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
 position = Vector2(-92, -114)
 scale = Vector2(0.26, 0.26)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=40491100]
+
+[node name="GameInterface" parent="." unique_id=1433403699 instance=ExtResource("3_epypp")]
+scale = Vector2(2, 2)
+size_flags_horizontal = 22
+size_flags_vertical = 22

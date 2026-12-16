@@ -5,6 +5,8 @@ extends Node2D
 
 @export var PROJECTILE : PackedScene 
 
-func _ready():
-	var p = PROJECTILE.instantiate()
-	self.add_child(p)
+func fire(dir : Vector2):
+	var p = PROJECTILE.instantiate() as Projectile
+	p.global_position = self.global_position
+	self.get_parent().get_parent().add_sibling(p)
+	p.fire(dir)

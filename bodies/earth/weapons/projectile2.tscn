@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cnjlkn3qaajmk"]
+
+[ext_resource type="Script" uid="uid://cq7kgcnns60lg" path="res://bodies/earth/weapons/projectile.gd" id="1_kyw0r"]
+[ext_resource type="Texture2D" uid="uid://ssy0ptvhg8iy" path="res://assets/weapons/missile.png" id="2_2wnts"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eleqw"]
+size = Vector2(4, 8)
+
+[node name="Projectile" type="CharacterBody2D" unique_id=562473898]
+collision_mask = 2
+script = ExtResource("1_kyw0r")
+speed = 150.0
+
+[node name="Projectile" type="Sprite2D" parent="." unique_id=1135323154]
+modulate = Color(0.17161894, 0, 1, 1)
+texture_filter = 1
+texture = ExtResource("2_2wnts")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1798750533]
+shape = SubResource("RectangleShape2D_eleqw")

@@ -6,5 +6,3 @@
 [node name="Weapon" type="Node2D" unique_id=1269192669]
 script = ExtResource("1_3w424")
 PROJECTILE = ExtResource("2_3kgkf")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1291482900]

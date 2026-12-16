@@ -6,13 +6,14 @@ class_name Satellite extends Node2D
 @export var detection_dir : Vector2
 @export var sights : Line2D
 
-var projectile : PackedScene = preload("res://bodies/earth/weapons/projectile.tscn")
 var has_mouse : bool = false
+var weapons : Array[Weapon]
 
 func _ready():
 	detection_area.rotate(detection_dir.angle())
 	detection_area.mouse_entered.connect(_on_mouse_enter)
 	detection_area.mouse_exited.connect(_on_mouse_exit)
+	
 
 func _on_mouse_enter():
 	has_mouse = true
@@ -31,8 +32,5 @@ func handle_pointer(dir : Vector2, primary : bool):
 		sights.width = 3
 	sights.set_point_position(1, to_local(dir*100000)*0.035)
 
-func fire(dir : Vector2):
-	var p = projectile.instantiate() as Projectile
-	p.global_position = self.global_position
-	self.get_parent().get_parent().add_sibling(p)
-	p.fire(dir)
+func fire(weapon_index : int, dir : Vector2):
+	weapons[weapon_index].fire(dir)

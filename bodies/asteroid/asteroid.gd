@@ -22,7 +22,7 @@ func _physics_process(delta):
 	falling_velocity += delta*falling_modifier
 
 	Tracer.clear_points()
-	print(delta)
+	#print(delta)
 	if tracer_on:
 		var test_point : Vector2 = global_position
 		Tracer.add_point(to_local(test_point))
