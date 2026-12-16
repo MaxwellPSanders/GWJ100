@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://new4rus2pjgt"]
+
+[ext_resource type="Script" uid="uid://b7lm6f4nl7os" path="res://bodies/earth/weapons/weapon.gd" id="1_3w424"]
+[ext_resource type="PackedScene" uid="uid://cdmwoh315hvu3" path="res://bodies/earth/weapons/projectile.tscn" id="2_3kgkf"]
+
+[node name="Weapon" type="Node2D" unique_id=1269192669]
+script = ExtResource("1_3w424")
+PROJECTILE = ExtResource("2_3kgkf")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1291482900]

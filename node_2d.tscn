@@ -2,12 +2,20 @@
 
 [ext_resource type="PackedScene" uid="uid://51nqba8453x3" path="res://bodies/earth/Earth.tscn" id="1_0e48y"]
 [ext_resource type="PackedScene" uid="uid://ckypii4pdgq8j" path="res://bodies/asteroid/asteroid.tscn" id="2_0e48y"]
+[ext_resource type="PackedScene" uid="uid://ehdfgnbaxt6n" path="res://UI/scenes/game_interface.tscn" id="3_epypp"]
 
 [node name="Node2D" type="Node2D" unique_id=894151698]
 
+[node name="GameInterface" parent="." unique_id=1433403699 instance=ExtResource("3_epypp")]
+scale = Vector2(2, 2)
+size_flags_horizontal = 22
+size_flags_vertical = 22
+
 [node name="Earth" parent="." unique_id=421072401 instance=ExtResource("1_0e48y")]
-position = Vector2(589, 298)
-scale = Vector2(2.935, 2.935)
 num_satellites = 539
 
 [node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
+position = Vector2(-92, -114)
+scale = Vector2(0.26, 0.26)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=40491100]
