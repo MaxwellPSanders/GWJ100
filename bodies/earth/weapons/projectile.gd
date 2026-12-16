@@ -8,4 +8,6 @@ func fire(dir : Vector2):
 
 func _physics_process(delta):
 	move_and_slide()
-	
+	#projectiles deleted after travelling a certain distance; value is hardcoded based on distance from Earth to edge of cirle
+	if position.length() > 400:
+		self.queue_free()

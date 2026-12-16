@@ -6,3 +6,7 @@
 [node name="Weapon" type="Node2D" unique_id=1269192669]
 script = ExtResource("1_au7hf")
 PROJECTILE = ExtResource("2_og0qm")
+
+[node name="Cooldown" type="Timer" parent="." unique_id=1303754227]
+wait_time = 0.1
+one_shot = true
