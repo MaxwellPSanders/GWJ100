@@ -274,6 +274,16 @@ size_flags_vertical = 4
 [node name="Title" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=901714915]
 texture_filter = 1
 layout_mode = 2
+tooltip_text = ".                    .
+    R epublic
+      of
+    E arth's
+con V ergent
+    O bject
+    L ocal
+    VE locity
+    R eassignment
+.                    ."
 texture = ExtResource("13_6hs2c")
 expand_mode = 5
 
