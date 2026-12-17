@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c4pe3m30emmtx" path="res://assets/stellar_bodies/asteroids/60.png" id="1_p0ukn"]
 [ext_resource type="Script" uid="uid://cmjvh1nchfd61" path="res://bodies/asteroid/asteroid.gd" id="2_gm5ib"]
-[ext_resource type="PackedScene" uid="uid://cssheugswytr4" path="res://mineral.tscn" id="2_y8dbd"]
+[ext_resource type="PackedScene" uid="uid://cssheugswytr4" path="res://bodies/asteroid/mineral.tscn" id="2_y8dbd"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_q6r6c"]
 radius = 18.027756

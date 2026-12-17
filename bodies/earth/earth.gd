@@ -23,7 +23,6 @@ func _ready():
 		sat.detection_dir = Vector2.RIGHT.rotated(angle)
 		for weapon in weapon_scenes:
 			var w = weapon.instantiate() as Weapon
-			w.global_position = sat.global_position
 			sat.weapons.append(w)
 			sat.add_child(w)
 		satellite_holder.add_child(sat)

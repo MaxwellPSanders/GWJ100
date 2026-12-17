@@ -5,8 +5,10 @@ extends Area2D
 var collected : bool = false
 var scattered : bool = false
 @export var color : Color
-@export var min_speed : float
-@export var max_speed : float
+@export var min_speed : float = 20.0
+@export var max_speed : float = 50.0
+@export var min_angle : float = -PI/4
+@export var max_angle : float = PI/4
 var dir : Vector2
 var speed : float
 
@@ -16,6 +18,7 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if scattered:
+		#print("wahoo!")
 		self.global_position += dir * speed * delta
 
 func _collect():
@@ -28,4 +31,4 @@ func scatter():
 	visible = true
 	scattered = true
 	speed = randf_range(min_speed, max_speed)
-	dir = Vector2.DOWN.rotated(randf_range(0,2*PI))
+	dir = (self.global_position - Globals.earth.global_position).normalized().rotated(randf_range(min_angle, max_angle))

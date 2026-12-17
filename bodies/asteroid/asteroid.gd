@@ -41,8 +41,10 @@ func destroy():
 func _ready() -> void:
 	disappear_timer.timeout.connect(self.queue_free)
 	if mineral_scenes.size() > 0:
-		for m in mineral_scenes:
-			var mineral = m.instantiate()
+		#for m in mineral_scenes:
+		for i in range(hit_points):
+			#grab a random mineral variant from the array
+			var mineral = Globals.mineral_scenes.pick_random().instantiate()
 			minerals.append(mineral)
 			mineral.visible = false
 			self.add_child(mineral)

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cssheugswytr4"]
+
+[ext_resource type="Script" uid="uid://db8dh5vmbtp62" path="res://bodies/asteroid/mineral.gd" id="1_dfvjl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rreyg"]
+size = Vector2(40, 40)
+
+[node name="Mineral" type="Area2D" unique_id=539802296]
+script = ExtResource("1_dfvjl")
+color = Color(1, 0, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1153052071]
+shape = SubResource("RectangleShape2D_rreyg")
+
+[node name="Sprite2D" type="ColorRect" parent="." unique_id=2073321664]
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+mouse_filter = 2
