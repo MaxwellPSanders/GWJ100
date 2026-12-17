@@ -8,7 +8,6 @@
 
 [node name="Earth" parent="." unique_id=421072401 instance=ExtResource("1_0e48y")]
 num_satellites = 10
-sat_dist_from_earth = null
 
 [node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
 position = Vector2(-92, -114)

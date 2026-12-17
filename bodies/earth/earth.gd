@@ -49,14 +49,9 @@ func _process(delta):
 		sat.handle_pointer((mouse_pos-sat.global_position).normalized(),sat == best_sat)
 
 	if Input.is_action_just_pressed("switch_weapon_up"):
-		print("active weapon before switch up ", active_weapon)
 		active_weapon = clampi(active_weapon+1, 0, weapon_scenes.size()-1)
-		print("active weapon after switch up ", active_weapon)
 	elif Input.is_action_just_pressed("switch_weapon_down"):
-		print("active weapon before switch down ", active_weapon)
 		active_weapon = clampi(active_weapon-1, 0, weapon_scenes.size()-1)
-		print("active weapon after switch down ", active_weapon)
-		
 	if (Input.is_action_pressed("shoot") or Input.is_action_pressed("shoot_all")) and valid_satellites.size() > 0:
 		if Input.is_action_pressed("shoot"):
 			var sat = valid_satellites.reduce(func(best, current):

@@ -6,8 +6,8 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_eleqw"]
 size = Vector2(4, 8)
 
-[node name="Projectile" type="CharacterBody2D" unique_id=562473898]
-collision_mask = 2
+[node name="Projectile" type="Area2D" unique_id=815978734]
+collision_layer = 2
 script = ExtResource("1_kyw0r")
 speed = 150.0
 

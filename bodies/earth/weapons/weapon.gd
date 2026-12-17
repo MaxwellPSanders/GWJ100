@@ -17,7 +17,7 @@ func fire(dir : Vector2):
 	if can_fire:
 		var p = PROJECTILE.instantiate() as Projectile
 		p.global_position = self.global_position
-		self.get_parent().get_parent().add_sibling(p)
+		Globals.earth.add_sibling(p)
 		p.fire(dir)
 		can_fire = false
 		cooldown.start()
