@@ -9,25 +9,15 @@
 
 [node name="Node2D" type="Node2D" unique_id=894151698]
 
-[node name="Earth" parent="." unique_id=421072401 instance=ExtResource("1_0e48y")]
-num_satellites = 10
-
-[node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
-position = Vector2(-92, -114)
-scale = Vector2(0.26, 0.26)
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=40491100]
-
-[node name="GameInterface" parent="." unique_id=1433403699 instance=ExtResource("3_epypp")]
-scale = Vector2(3, 3)
-size_flags_horizontal = 22
-size_flags_vertical = 22
-
 [node name="bg_scroll" type="Control" parent="." unique_id=805085858]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -540.0
+offset_top = -540.0
+offset_right = 540.0
+offset_bottom = 540.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 19
@@ -41,7 +31,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 31.111084
+offset_left = -3.0517578e-05
+offset_right = 840.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(3.8272529, 3.8272529)
@@ -56,7 +47,7 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 4528.0
-offset_right = 4559.1113
+offset_right = 5368.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(3.8272529, 3.8272529)
@@ -69,7 +60,7 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 31.111115
+offset_right = 840.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2.32474, 2.32474)
@@ -82,10 +73,24 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 2750.0002
-offset_right = 2781.1113
+offset_left = 2750.0
+offset_right = 3590.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2.32474, 2.32474)
 texture = ExtResource("6_rj586")
 expand_mode = 3
+
+[node name="Earth" parent="." unique_id=421072401 instance=ExtResource("1_0e48y")]
+num_satellites = 10
+
+[node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
+position = Vector2(-92, -114)
+scale = Vector2(0.26, 0.26)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=40491100]
+
+[node name="GameInterface" parent="." unique_id=1433403699 instance=ExtResource("3_epypp")]
+scale = Vector2(3, 3)
+size_flags_horizontal = 22
+size_flags_vertical = 22

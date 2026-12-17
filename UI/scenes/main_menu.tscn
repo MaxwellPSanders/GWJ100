@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://cpsgw844xa3bu" path="res://assets/stellar_bodies/comet/Comet3.png" id="10_kqgft"]
 [ext_resource type="Texture2D" uid="uid://bygcaaite8w6p" path="res://assets/stellar_bodies/comet/Comet4.png" id="11_e8wnu"]
 [ext_resource type="Texture2D" uid="uid://bihflxhjcagu0" path="res://assets/stellar_bodies/comet/Comet5.png" id="12_gvpag"]
+[ext_resource type="Texture2D" uid="uid://d07jlkr5bwwtj" path="res://UI/images/title.png" id="13_6hs2c"]
 [ext_resource type="Texture2D" uid="uid://ci5ncaj02iaks" path="res://assets/stellar_bodies/comet/Comet6.png" id="13_byjbw"]
 [ext_resource type="Texture2D" uid="uid://q41vafrsusyh" path="res://assets/stellar_bodies/comet/Comet7.png" id="14_ufdd6"]
 [ext_resource type="Texture2D" uid="uid://b80e2bkl6fqf1" path="res://assets/stellar_bodies/comet/Comet8.png" id="15_c7tcs"]
@@ -256,7 +257,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 100
 theme_override_constants/margin_top = 150
-theme_override_constants/margin_right = 576
+theme_override_constants/margin_right = 521
 theme_override_constants/margin_bottom = 100
 
 [node name="Panel" type="Panel" parent="MarginContainer" unique_id=25468451]
@@ -270,12 +271,11 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
 
-[node name="Title" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=2048005155]
+[node name="Title" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=901714915]
+texture_filter = 1
 layout_mode = 2
-theme_override_font_sizes/normal_font_size = 48
-bbcode_enabled = true
-text = "TITLE"
-fit_content = true
+texture = ExtResource("13_6hs2c")
+expand_mode = 5
 
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=839120452]
 layout_mode = 2
