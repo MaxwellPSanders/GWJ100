@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://crj1s634qco2n"]
+
+[ext_resource type="Script" uid="uid://bg2hlj0dcf0rj" path="res://UI/scene_transition/scene_transition.gd" id="1_8lqr7"]
+
+[sub_resource type="Animation" id="Animation_3p27e"]
+resource_name = "DISSOLVE"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("dissolveRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_8lqr7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("dissolveRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ttbh2"]
+_data = {
+&"DISSOLVE": SubResource("Animation_3p27e"),
+&"RESET": SubResource("Animation_8lqr7")
+}
+
+[node name="SceneTransition" type="CanvasLayer" unique_id=603486001]
+script = ExtResource("1_8lqr7")
+
+[node name="dissolveRect" type="ColorRect" parent="." unique_id=383872145]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_right = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+mouse_behavior_recursive = 1
+color = Color(0, 0, 0, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="dissolveRect" unique_id=1216805434]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -59.18283
+offset_top = -7.0
+offset_right = 59.18219
+offset_bottom = 57.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "LOADING..."
+fit_content = true
+horizontal_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=693061858]
+libraries/ = SubResource("AnimationLibrary_ttbh2")
+autoplay = &"DISSOLVE"

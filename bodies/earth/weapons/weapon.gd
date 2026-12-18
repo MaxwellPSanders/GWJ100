@@ -5,7 +5,11 @@ extends Node2D
 
 @export var PROJECTILE : PackedScene
 @onready var cooldown : Timer = $Cooldown
+@export var name_label : String = "Weapon"
 var can_fire : bool = true
+@export var unlocked : bool = false
+@export var cursor_image : Resource = preload("res://assets/32_shadow/Cursor-0.png")
+@export var laser_guided : bool = false
 
 func _ready():
 	cooldown.timeout.connect(_on_cooldown)

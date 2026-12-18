@@ -19,5 +19,5 @@ func _on_hit(body: Node2D):
 func _physics_process(delta):
 	self.global_position += velocity*delta
 	#projectiles deleted after travelling a certain distance; value is hardcoded based on distance from Earth to edge of cirle
-	if position.length() > 400:
+	if position.length() > 500:
 		self.queue_free()

@@ -2,20 +2,20 @@
 
 [ext_resource type="PackedScene" uid="uid://bnhiheun516ie" path="res://assets/stellar_bodies/earth/earth_sprite.tscn" id="1_qofhy"]
 [ext_resource type="Script" uid="uid://dt1dn5jxrhflu" path="res://bodies/earth/earth.gd" id="1_y0tny"]
-[ext_resource type="PackedScene" uid="uid://1ntycup8udxw" path="res://bodies/earth/weapons/weapon2.tscn" id="2_xpl88"]
-[ext_resource type="PackedScene" uid="uid://new4rus2pjgt" path="res://bodies/earth/weapons/weapon.tscn" id="3_3n8pt"]
 [ext_resource type="Script" uid="uid://ctlrd0i4f8v14" path="res://UI/scenes/orbiter.gd" id="3_vcvmu"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y0tny"]
-radius = 19.046114
+radius = 27.0
 
 [node name="Ert" type="StaticBody2D" unique_id=1243277891]
 script = ExtResource("1_y0tny")
-weapon_scenes = Array[PackedScene]([ExtResource("2_xpl88"), ExtResource("3_3n8pt")])
+sat_dist_from_earth = 95.0
 
 [node name="AnimatedSprite2D" parent="." unique_id=15668670 instance=ExtResource("1_qofhy")]
+scale = Vector2(1.5, 1.5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1713677671]
+visible = false
 shape = SubResource("CircleShape2D_y0tny")
 
 [node name="SatelliteOrbiter" type="Node2D" parent="." unique_id=502902791]

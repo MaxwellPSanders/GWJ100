@@ -18,7 +18,6 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if scattered:
-		#print("wahoo!")
 		self.global_position += dir * speed * delta
 
 func _collect():

@@ -59,7 +59,6 @@ func _physics_process(delta):
 		falling_velocity += delta*falling_modifier
 
 		Tracer.clear_points()
-		#print(delta)
 		if tracer_on:
 			var test_point : Vector2 = global_position
 			Tracer.add_point(to_local(test_point))
@@ -75,5 +74,3 @@ func _physics_process(delta):
 				if test_point.distance_to($"../Earth".global_position) < 0.1:
 					break	
 				Tracer.add_point(to_local(test_point))
-
-	#print(global_position,Tracer.points)
