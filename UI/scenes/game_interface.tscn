@@ -2,10 +2,287 @@
 
 [ext_resource type="Texture2D" uid="uid://dnwju843p2gm0" path="res://UI/images/game_interface_bg.png" id="1_baeso"]
 [ext_resource type="Script" uid="uid://c7wyjd8caj44b" path="res://UI/scenes/weapon_select.gd" id="2_g5jom"]
+[ext_resource type="Texture2D" uid="uid://bv4tefkli18yv" path="res://UI/images/newspaper.png" id="4_daj7d"]
 [ext_resource type="Script" uid="uid://dhmfupfcqcmke" path="res://UI/scenes/mouse_target_zone.gd" id="4_hyvuk"]
+[ext_resource type="Script" uid="uid://r71jlgg77jym" path="res://UI/scenes/shop.gd" id="4_mta6e"]
+[ext_resource type="Theme" uid="uid://e3vsuy7e3h8d" path="res://UI/UI_Theme.tres" id="5_mta6e"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kdubu"]
 radius = 489.00922
+
+[sub_resource type="Animation" id="Animation_hyvuk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Paper/Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(440, 440)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Paper/Control:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Paper/Control:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../..:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../..:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Shop:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Paper:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_mta6e"]
+resource_name = "disappear"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Paper/Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(440, 440), Vector2(440, 1350)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Paper/Control:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.5235988]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Paper:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.75079215),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Shop:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.75079215),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_4btk2"]
+resource_name = "next_wave"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../..:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../..:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_daj7d"]
+resource_name = "spin_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Paper/Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(440, 440)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Paper/Control:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-12.566371, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Paper/Control:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../..:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.03333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../..:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Shop:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Paper:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mta6e"]
+_data = {
+&"RESET": SubResource("Animation_hyvuk"),
+&"disappear": SubResource("Animation_mta6e"),
+&"next_wave": SubResource("Animation_4btk2"),
+&"spin_in": SubResource("Animation_daj7d")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5jom"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g5jom"]
 
 [node name="GameInterface" type="Control" unique_id=1433403699]
 layout_mode = 3
@@ -41,3 +318,279 @@ script = ExtResource("4_hyvuk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MouseTargetZone" unique_id=1462125194]
 shape = SubResource("CircleShape2D_kdubu")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=366067844]
+root_node = NodePath("../SHOP/MarginContainer/Panel")
+libraries/ = SubResource("AnimationLibrary_mta6e")
+
+[node name="SHOP" type="Panel" parent="." unique_id=673299811]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -540.0
+offset_top = -540.0
+offset_right = 540.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_mta6e")
+
+[node name="MarginContainer" type="MarginContainer" parent="SHOP" unique_id=1678476411]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="Panel" type="Panel" parent="SHOP/MarginContainer" unique_id=272863345]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g5jom")
+
+[node name="Paper" type="Control" parent="SHOP/MarginContainer/Panel" unique_id=1350513053]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SHOP/MarginContainer/Panel/Paper" unique_id=902190228]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 860.0
+offset_bottom = 860.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+
+[node name="HSeparator" type="HSeparator" parent="SHOP/MarginContainer/Panel/Paper/VBoxContainer" unique_id=1889285288]
+layout_mode = 2
+theme_override_constants/separation = 35
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/VBoxContainer" unique_id=187541354]
+layout_mode = 2
+bbcode_enabled = true
+text = "[wave]WAVE CLEARED"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="SHOP/MarginContainer/Panel/Paper/VBoxContainer" unique_id=1025233004]
+layout_mode = 2
+theme_override_constants/separation = 751
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
+
+[node name="TO_SHOP" type="Button" parent="SHOP/MarginContainer/Panel/Paper/VBoxContainer" unique_id=549976951]
+layout_mode = 2
+theme = ExtResource("5_mta6e")
+text = "SHOP"
+flat = true
+
+[node name="Control" type="Control" parent="SHOP/MarginContainer/Panel/Paper" unique_id=236489833]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 420.0
+offset_top = 420.0
+offset_right = 459.9999
+offset_bottom = 460.00024
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="SHOP/MarginContainer/Panel/Paper/Control" unique_id=1434111346]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -259.99994
+offset_top = -260.0
+offset_right = 219.9993
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_daj7d")
+
+[node name="HEADLINE" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1085816728]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 151.0
+offset_right = 474.0
+offset_bottom = 197.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+text = "HEADLINE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="STORY1" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1555234226]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 226.0
+offset_right = 471.0
+offset_bottom = 275.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+scroll_active = false
+
+[node name="STORY2" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1374862176]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 298.0
+offset_right = 471.0
+offset_bottom = 347.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+scroll_active = false
+
+[node name="STORY3" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1666848574]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 370.0
+offset_right = 471.0
+offset_bottom = 419.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+scroll_active = false
+
+[node name="Shop" type="Control" parent="SHOP/MarginContainer/Panel" unique_id=1450774041]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SHOP/MarginContainer/Panel/Shop" unique_id=2028209364]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 860.0
+offset_bottom = 860.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+
+[node name="HSeparator" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1846733302]
+layout_mode = 2
+theme_override_constants/separation = 35
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1946885750]
+layout_mode = 2
+bbcode_enabled = true
+text = "[wave]WAVE CLEARED"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=270850920]
+layout_mode = 2
+theme_override_constants/separation = 751
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
+
+[node name="NEXT" type="Button" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=149253840]
+layout_mode = 2
+theme = ExtResource("5_mta6e")
+text = "NEXT WAVE"
+flat = true
+
+[node name="Control" type="Control" parent="SHOP/MarginContainer/Panel/Shop" unique_id=1259997292]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 420.0
+offset_top = 420.0
+offset_right = 459.9999
+offset_bottom = 460.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.001358e-05, 1.001358e-05)
+
+[node name="TextureRect" type="TextureRect" parent="SHOP/MarginContainer/Panel/Shop/Control" unique_id=199034340]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -259.99994
+offset_top = -260.0
+offset_right = 219.9993
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_daj7d")
+
+[node name="HEADLINE" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Shop/Control/TextureRect" unique_id=1939700142]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 151.0
+offset_right = 474.0
+offset_bottom = 197.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+text = "HEADLINE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="STORY1" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Shop/Control/TextureRect" unique_id=1862281892]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 226.0
+offset_right = 471.0
+offset_bottom = 275.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+scroll_active = false
+
+[node name="STORY2" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Shop/Control/TextureRect" unique_id=1860876062]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 298.0
+offset_right = 471.0
+offset_bottom = 347.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+scroll_active = false
+
+[node name="STORY3" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Shop/Control/TextureRect" unique_id=1885577045]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 370.0
+offset_right = 471.0
+offset_bottom = 419.0
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+scroll_active = false
