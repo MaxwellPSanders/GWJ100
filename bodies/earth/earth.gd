@@ -63,7 +63,7 @@ func _process(delta):
 		num_satellites += 1
 		init_satellites()
 
-	if (Input.is_action_pressed("shoot") or Input.is_action_pressed("shoot_all")) and valid_satellites.size() > 0:
+	if Globals.mouse_in_firing_area and valid_satellites.size() > 0 and (Input.is_action_pressed("shoot") or Input.is_action_pressed("shoot_all")):
 		if Input.is_action_pressed("shoot"):
 			var sat = valid_satellites.reduce(func(best, current):
 				return current if (current.global_position-mouse_pos).length() < (best.global_position-mouse_pos).length() else best

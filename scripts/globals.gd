@@ -31,8 +31,10 @@ func connect_mouse_target_zone():
 	mouse_target_zone.mouse_exited.connect(_mouse_exited)
 
 func _mouse_enterted():
+	mouse_in_firing_area = true
 	if earth.satellites[0] != null:
 		Input.set_custom_mouse_cursor(earth.satellites[0].weapons[earth.active_weapon].cursor_image,0, Vector2.ONE*13)
 
 func _mouse_exited():
+	mouse_in_firing_area = false
 	Input.set_custom_mouse_cursor(default_cursor,0, Vector2.ONE*2)
