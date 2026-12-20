@@ -51,7 +51,7 @@ func init_satellites():
 		var count : int = 0
 		for weapon in Globals.weapon_scenes:
 			var w = weapon.instantiate() as Weapon
-			if count >= Globals.weapons_unlocked:
+			if count >= Globals.blue_purchased:
 				w.unlocked = false
 			else:
 				w.unlocked = true
@@ -91,8 +91,8 @@ func _process(delta):
 					sat.fire(active_weapon, (mouse_pos-sat.global_position).normalized())
 
 		if Input.is_action_just_pressed("switch_weapon_up"):
-			active_weapon = clampi(active_weapon-1, 0, Globals.weapons_unlocked-1)
+			active_weapon = clampi(active_weapon-1, 0, Globals.blue_purchased-1)
 			emit_signal("weapon_changed",active_weapon)
 		elif Input.is_action_just_pressed("switch_weapon_down"):
-			active_weapon = clampi(active_weapon+1, 0, Globals.weapons_unlocked-1)
+			active_weapon = clampi(active_weapon+1, 0, Globals.blue_purchased-1)
 			emit_signal("weapon_changed",active_weapon)

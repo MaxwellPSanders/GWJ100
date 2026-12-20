@@ -2,7 +2,6 @@ extends Node
 
 @onready var default_cursor : Resource = load("res://assets/32_shadow/cursor_default.png")
 var earth : Earth
-var minerals_count : int = 0
 var shop_ui : Shop
 
 var mineral_scenes : Array[PackedScene] = [
@@ -27,21 +26,20 @@ var shields : int = 3
 
 var shields_bought : int = 0
 var num_satellites : int = 3
-var weapons_unlocked : int = 2
 var red_purchased : int = 0
 var green_purchased : int = 0
-var blue_purchased : int = 0
+var blue_purchased : int = 1
+var minerals_count : int = 100000
 
 func reset_game():
 	#anything that needs to be restored to a default value should be restored here.
-	minerals_count = 0
+	minerals_count = 100000
 	shields = 3
 	num_satellites = 3
 	shields_bought = 0
-	weapons_unlocked = 2
 	red_purchased = 0
 	green_purchased = 0
-	blue_purchased = 0
+	blue_purchased = 1
 
 func _physics_process(delta):
 	#mocking up the game sequencing using numbers to advance
@@ -49,12 +47,15 @@ func _physics_process(delta):
 	if Input.is_action_just_pressed("1"):
 		if shop_ui != null:
 			print("entering store phase")
-			#we should clear all active asteroids (projectiles will clear themselves during shop time)
 			in_shop = true
 			reset_cursor()
 			shop_ui.to_news()
-	#if Input.is_action_just_pressed("2"):
-	#	damage()
+	if Input.is_action_just_pressed("2"):
+		red_purchased += 1
+		earth.init_satellites()
+	if Input.is_action_just_pressed("3"):
+		green_purchased += 1
+		earth.init_satellites()
 func _ready():
 	pass
 	#Input.set_custom_mouse_cursor()

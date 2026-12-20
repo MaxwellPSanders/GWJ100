@@ -10,7 +10,7 @@ PROJECTILE = ExtResource("2_og0qm")
 name_label = "BLUE BEAM"
 
 [node name="Cooldown" type="Timer" parent="." unique_id=1303754227]
-wait_time = 0.1
+wait_time = 0.25
 one_shot = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=42888194]

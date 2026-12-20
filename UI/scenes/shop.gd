@@ -39,6 +39,7 @@ func _buy_shield():
 		#play purchase noise
 		Globals.shields_display.set_shields()
 		shield_label.text = str(Globals.shields) + "/3"
+		set_prices()
 	else:
 		print("not buying shield")
 		pass
@@ -52,6 +53,7 @@ func _buy_satellite():
 		Globals.num_satellites += 1
 		sat_label.text = str(Globals.num_satellites) + "/50"
 		#play purchase noise
+		set_prices()
 	else:
 		print("not buying sat")
 		pass

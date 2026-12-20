@@ -14,7 +14,7 @@ var clockwise = false
 @export var mineral_scenes : Array[PackedScene]
 var minerals : Array[Mineral]
 
-@export var hit_points : int = 5
+@export var hit_points : float = 5.0
 var destroyed : bool = false
 @onready var disappear_timer: Timer = $DisappearTimer
 @onready var sprite_2d: Sprite2D = $Sprite2D
