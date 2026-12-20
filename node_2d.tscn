@@ -94,3 +94,4 @@ script = ExtResource("5_kdubu")
 [node name="GameInterface" parent="." unique_id=1433403699 instance=ExtResource("3_epypp")]
 size_flags_horizontal = 22
 size_flags_vertical = 22
+metadata/_edit_lock_ = true

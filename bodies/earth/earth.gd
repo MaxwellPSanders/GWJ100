@@ -29,6 +29,7 @@ func _ready():
 	self.body_entered.connect(_damage)
 
 func _damage(body):
+	print('hello')
 	if body is Asteroid:
 		Globals.damage()
 

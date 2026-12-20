@@ -15,10 +15,10 @@ point_count = 2
 offsets = PackedFloat32Array(0, 0.83928573)
 colors = PackedColorArray(0.25521326, 0.50929475, 0.35339466, 1, 0, 0, 0, 0)
 
-[node name="Asteroid" type="StaticBody2D" unique_id=350408165 node_paths=PackedStringArray("Tracer")]
+[node name="Asteroid" type="Area2D" unique_id=1669147041]
 script = ExtResource("2_gm5ib")
-Tracer = NodePath("Line2D")
 mineral_scenes = Array[PackedScene]([ExtResource("2_y8dbd")])
+metadata/_custom_type_script = "uid://cmjvh1nchfd61"
 
 [node name="StaticBody2D" type="CollisionShape2D" parent="." unique_id=92568623]
 shape = SubResource("CircleShape2D_q6r6c")
