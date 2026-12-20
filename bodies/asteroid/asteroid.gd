@@ -31,6 +31,7 @@ func destroy():
 	#destroyed sound
 	destroyed = true
 	sprite_2d.visible = false
+	$StaticBody2D.queue_free()
 	disappear_timer.start()
 	for m in minerals:
 		m.scatter()
