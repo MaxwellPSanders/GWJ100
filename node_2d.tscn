@@ -89,6 +89,7 @@ sat_dist_from_earth = 100.0
 [node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
 position = Vector2(-92, -114)
 scale = Vector2(0.26, 0.26)
+falling_velocity = 154
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=40491100]
 

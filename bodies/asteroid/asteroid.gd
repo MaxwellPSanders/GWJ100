@@ -1,5 +1,5 @@
 class_name Asteroid
-extends StaticBody2D
+extends Area2D
 
 @export var orbital_velocity = 100
 @export var falling_velocity = 1

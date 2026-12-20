@@ -10,9 +10,9 @@ func fire(dir : Vector2):
 	velocity = dir * speed
 
 func _ready() -> void:
-	self.body_entered.connect(_on_hit)
+	self.area_entered.connect(_on_hit)
 
-func _on_hit(body: Node2D):
+func _on_hit(body: Area2D):
 	if body is Asteroid:
 		body.hit(damage)
 		self.queue_free()

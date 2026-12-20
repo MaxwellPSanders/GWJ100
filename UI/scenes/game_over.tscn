@@ -21,6 +21,8 @@
 [ext_resource type="Texture2D" uid="uid://c4cg6nl47qc3i" path="res://assets/32/Heart.png" id="17_6hao8"]
 [ext_resource type="Script" uid="uid://ctlrd0i4f8v14" path="res://UI/scenes/orbiter.gd" id="17_danx7"]
 [ext_resource type="PackedScene" uid="uid://bov76m2su267u" path="res://assets/stellar_bodies/moon/moon_sprite.tscn" id="18_km48t"]
+[ext_resource type="PackedScene" uid="uid://2i6og4vt7128" path="res://assets/stellar_bodies/fractured/fractured_sprite.tscn" id="19_3k12w"]
+[ext_resource type="Texture2D" uid="uid://b77joa0dwffhe" path="res://UI/images/explosion.png" id="21_qtyk2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ud3mo"]
 atlas = ExtResource("13_wul76")
@@ -156,6 +158,77 @@ animations = [{
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3yjjd"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_02pf2"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0iwg"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hamdq"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulamk"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcot1"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkujp"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_poe3v"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(0, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_flg6k"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(64, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86r4r"]
+atlas = ExtResource("21_qtyk2")
+region = Rect2(128, 128, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vcvmu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_02pf2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n0iwg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hamdq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulamk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcot1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkujp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_poe3v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_flg6k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86r4r")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="GameOver" type="Control" unique_id=1433545429]
 layout_mode = 3
 anchors_preset = 15
@@ -164,6 +237,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_j4dt8")
+is_game_over = true
 
 [node name="bg_scroll" type="Control" parent="." unique_id=101269486]
 layout_mode = 1
@@ -250,7 +324,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 100
 theme_override_constants/margin_top = 305
-theme_override_constants/margin_right = 521
+theme_override_constants/margin_right = 429
 theme_override_constants/margin_bottom = 100
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1909874528]
@@ -295,7 +369,7 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_3yjjd")
 layout_mode = 2
 theme = ExtResource("15_keua2")
 theme_override_font_sizes/font_size = 24
-text = "TRY AGAIN?"
+text = "RETURN TO MAIN MENU"
 flat = true
 alignment = 0
 
@@ -466,15 +540,24 @@ position = Vector2(542, 811)
 scale = Vector2(2.454545, 2.4545448)
 texture = ExtResource("17_6hao8")
 
-[node name="EarthSprite" parent="." unique_id=15668670 instance=ExtResource("16_6ouv1")]
+[node name="FracturedSprite" parent="." unique_id=15668670 instance=ExtResource("19_3k12w")]
 position = Vector2(783, 562)
 scale = Vector2(3.2330747, 3.2330747)
 
-[node name="MoonOrbiter" type="Node2D" parent="EarthSprite" unique_id=1930735008]
+[node name="EarthSprite2" parent="." unique_id=649255515 instance=ExtResource("16_6ouv1")]
+position = Vector2(783, 562)
+scale = Vector2(3.2330747, 3.2330747)
+sprite_frames = SubResource("SpriteFrames_vcvmu")
+animation = &"default"
+autoplay = "default"
+frame = 2
+frame_progress = 0.76361734
+
+[node name="MoonOrbiter" type="Node2D" parent="EarthSprite2" unique_id=1065304837]
 scale = Vector2(0.30930308, 0.30930308)
 script = ExtResource("17_danx7")
 
-[node name="MoonSprite" parent="EarthSprite/MoonOrbiter" unique_id=126225372 instance=ExtResource("18_km48t")]
+[node name="MoonSprite" parent="EarthSprite2/MoonOrbiter" unique_id=1317835762 instance=ExtResource("18_km48t")]
 position = Vector2(300, 0)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1908220837]

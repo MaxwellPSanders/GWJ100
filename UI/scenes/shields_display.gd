@@ -2,9 +2,9 @@ class_name ShieldsDisplay
 extends Control
 
 @onready var shields : Array[TextureRect] = [
-	$ShieldPip1/ShieldPipTex,
+	$ShieldPip3/ShieldPipTex,
 	$ShieldPip2/ShieldPipTex,
-	$ShieldPip3/ShieldPipTex
+	$ShieldPip1/ShieldPipTex
 ]
 
 var full_shield : Resource = load("res://UI/images/shield_pip_full.png")
@@ -23,3 +23,4 @@ func set_shields():
 			shield.texture = full_shield
 		else:
 			shield.texture = empty_shield
+		count += 1
