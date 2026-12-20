@@ -28,8 +28,8 @@ var shields_bought : int = 0
 var num_satellites : int = 3
 var red_purchased : int = 0
 var green_purchased : int = 0
-var blue_purchased : int = 1
-var minerals_count : int = 100000
+var blue_purchased : int = 3
+var minerals_count : int = 0
 
 var current_level : int = 1
 var level_began : bool = false
@@ -37,13 +37,14 @@ signal generate_level
 
 func reset_game():
 	#anything that needs to be restored to a default value should be restored here.
-	minerals_count = 100000
+	minerals_count = 0
 	shields = 3
 	num_satellites = 3
 	shields_bought = 0
 	red_purchased = 0
 	green_purchased = 0
-	blue_purchased = 1
+	blue_purchased = 3
+	current_level = 1
 
 func go_to_shop():
 	current_level += 1

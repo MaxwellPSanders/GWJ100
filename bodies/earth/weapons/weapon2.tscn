@@ -15,4 +15,4 @@ one_shot = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=42888194]
 stream = ExtResource("3_xnwum")
-volume_db = -30.0
+volume_db = -50.0
