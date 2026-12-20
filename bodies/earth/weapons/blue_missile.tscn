@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cnjlkn3qaajmk"]
+
+[ext_resource type="Script" uid="uid://cq7kgcnns60lg" path="res://bodies/earth/weapons/projectile.gd" id="1_cx30q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eleqw"]
+size = Vector2(2, 10)
+
+[node name="Projectile" type="Area2D" unique_id=815978734]
+collision_layer = 2
+script = ExtResource("1_cx30q")
+speed = 250.0
+damage = 1
+
+[node name="Projectile" type="ColorRect" parent="." unique_id=1130140268]
+modulate = Color(0.22778666, 0.66811115, 1, 1)
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -5.0
+offset_right = 1.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1798750533]
+shape = SubResource("RectangleShape2D_eleqw")

@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://new4rus2pjgt"]
 
 [ext_resource type="Script" uid="uid://b7lm6f4nl7os" path="res://bodies/earth/weapons/weapon.gd" id="1_3w424"]
-[ext_resource type="PackedScene" uid="uid://cdmwoh315hvu3" path="res://bodies/earth/weapons/projectile.tscn" id="2_3kgkf"]
+[ext_resource type="PackedScene" uid="uid://cdmwoh315hvu3" path="res://bodies/earth/weapons/missile.tscn" id="2_3kgkf"]
+[ext_resource type="Texture2D" uid="uid://db80y4vc21u6l" path="res://assets/32_shadow/Cursor-2.png" id="3_cfrgs"]
 
 [node name="Weapon" type="Node2D" unique_id=1269192669]
 script = ExtResource("1_3w424")
 PROJECTILE = ExtResource("2_3kgkf")
 name_label = "MISSILES"
+cursor_image = ExtResource("3_cfrgs")
 
 [node name="Cooldown" type="Timer" parent="." unique_id=1989639896]
+wait_time = 0.5
 one_shot = true

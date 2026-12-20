@@ -17,7 +17,6 @@ signal weapon_added
 
 func _ready():
 	Globals.earth = self
-	num_satellites = clampi(num_satellites,1,50)
 
 	init_satellites()
 
@@ -36,6 +35,7 @@ func _on_body_entered(body: Area2D) -> void:
 			Globals.damage()
 
 func init_satellites():
+	num_satellites = clampi(Globals.num_satellites,1,50)
 	for sat in satellites:
 		sat.queue_free()
 		for weapon in sat.weapons:
@@ -48,10 +48,16 @@ func init_satellites():
 		sat.position = Vector2.RIGHT.rotated(angle)*sat_dist_from_earth
 		sat.detection_dir = Vector2.RIGHT.rotated(angle)
 		satellites.append(sat)
+		var count : int = 0
 		for weapon in Globals.weapon_scenes:
 			var w = weapon.instantiate() as Weapon
+			if count >= Globals.weapons_unlocked:
+				w.unlocked = false
+			else:
+				w.unlocked = true
 			sat.weapons.append(w)
 			sat.add_child(w)
+			count += 1
 		satellite_holder.add_child(sat)
 
 func _process(delta):
@@ -70,9 +76,9 @@ func _process(delta):
 		for sat in valid_satellites:
 			sat.handle_pointer((mouse_pos-sat.global_position).normalized(),sat == best_sat)
 
-		if Input.is_action_just_pressed("ui_accept"):
-			num_satellites += 1
-			init_satellites()
+		#if Input.is_action_just_pressed("ui_accept"):
+		#	num_satellites += 1
+		#	init_satellites()
 
 		if Globals.mouse_in_firing_area and valid_satellites.size() > 0 and (Input.is_action_pressed("shoot") or Input.is_action_pressed("shoot_all")):
 			if Input.is_action_pressed("shoot"):

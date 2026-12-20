@@ -1,3 +1,4 @@
+class_name WeaponSelect
 extends VBoxContainer
 
 @onready var default_button : PackedScene = preload("res://UI/scenes/weapon_button.tscn")
@@ -6,11 +7,19 @@ var highlight_index : int = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	Globals.weapon_select = self
 	Globals.earth.weapon_changed.connect(_switch_weapon)
 	Globals.earth.weapon_added.connect(_add_weapon)
+	refresh_weapons()
+
+func refresh_weapons():
 	if Globals.earth.satellites[0] != null:
+		for button in buttons:
+			button.queue_free()
+		buttons = []
 		for weapon in Globals.earth.satellites[0].weapons:
-			_add_weapon(weapon.name_label)
+			if weapon.unlocked:
+				_add_weapon(weapon.name_label)
 		_switch_weapon(0)
 
 func _add_weapon(label_name : String):

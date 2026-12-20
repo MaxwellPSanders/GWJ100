@@ -14,7 +14,7 @@ func _process(delta):
 	fog_2.position.x -= delta * fog_speed
 	stars_1.position.x -= delta * star_speed
 	stars_2.position.x -= delta * star_speed
-	
+
 	if fog_1.position.x < -4528:
 		fog_1.position.x = 4528
 	if fog_2.position.x < -4528:

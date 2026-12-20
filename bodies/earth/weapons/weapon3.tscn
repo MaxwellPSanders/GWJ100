@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://7m4csd54y303"]
+
+[ext_resource type="Script" uid="uid://b7lm6f4nl7os" path="res://bodies/earth/weapons/weapon.gd" id="1_ccf5w"]
+[ext_resource type="PackedScene" uid="uid://bjxfqw2gwsdyg" path="res://bodies/earth/weapons/big_bomb.tscn" id="2_64llk"]
+[ext_resource type="Texture2D" uid="uid://bsv15lcs5ka0m" path="res://assets/32_shadow/Cursor-6.png" id="3_64llk"]
+
+[node name="Weapon" type="Node2D" unique_id=1269192669]
+script = ExtResource("1_ccf5w")
+PROJECTILE = ExtResource("2_64llk")
+name_label = "BIG BOMB"
+cursor_image = ExtResource("3_64llk")
+
+[node name="Cooldown" type="Timer" parent="." unique_id=1303754227]
+one_shot = true

@@ -11,8 +11,9 @@ var mineral_scenes : Array[PackedScene] = [
 ]
 
 var weapon_scenes : Array[PackedScene] = [
-	preload("res://bodies/earth/weapons/missile_launcher.tscn"),
-	preload("res://bodies/earth/weapons/weapon2.tscn")
+	preload("res://bodies/earth/weapons/weapon.tscn"),
+	preload("res://bodies/earth/weapons/weapon2.tscn"),
+	preload("res://bodies/earth/weapons/weapon3.tscn")
 ]
 
 var mouse_target_zone : Area2D
@@ -20,13 +21,27 @@ var mouse_in_firing_area : bool = false
 var in_shop : bool = false
 var minerals_display : MineralsDisplay
 var shields_display : ShieldsDisplay
+var weapon_select : WeaponSelect
 
 var shields : int = 3
+
+var shields_bought : int = 0
+var num_satellites : int = 3
+var weapons_unlocked : int = 2
+var red_purchased : int = 0
+var green_purchased : int = 0
+var blue_purchased : int = 0
 
 func reset_game():
 	#anything that needs to be restored to a default value should be restored here.
 	minerals_count = 0
 	shields = 3
+	num_satellites = 3
+	shields_bought = 0
+	weapons_unlocked = 2
+	red_purchased = 0
+	green_purchased = 0
+	blue_purchased = 0
 
 func _physics_process(delta):
 	#mocking up the game sequencing using numbers to advance
@@ -38,8 +53,8 @@ func _physics_process(delta):
 			in_shop = true
 			reset_cursor()
 			shop_ui.to_news()
-	if Input.is_action_just_pressed("2"):
-		damage()
+	#if Input.is_action_just_pressed("2"):
+	#	damage()
 func _ready():
 	pass
 	#Input.set_custom_mouse_cursor()

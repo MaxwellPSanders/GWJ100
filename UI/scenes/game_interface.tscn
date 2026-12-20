@@ -7,7 +7,7 @@
 [ext_resource type="Script" uid="uid://r71jlgg77jym" path="res://UI/scenes/shop.gd" id="4_mta6e"]
 [ext_resource type="Theme" uid="uid://e3vsuy7e3h8d" path="res://UI/UI_Theme.tres" id="5_mta6e"]
 [ext_resource type="Script" uid="uid://bhnm2p1nvrx7n" path="res://UI/scenes/shields_display.gd" id="5_q3o84"]
-[ext_resource type="PackedScene" uid="uid://bmutu8m4kblgm" path="res://UI/scenes/item.tscn" id="7_4btk2"]
+[ext_resource type="PackedScene" uid="uid://bmutu8m4kblgm" path="res://UI/scenes/red_item.tscn" id="7_4btk2"]
 [ext_resource type="Texture2D" uid="uid://cm0jod6d3and1" path="res://UI/images/shield_pip_empty.png" id="7_xipaj"]
 [ext_resource type="Script" uid="uid://swpajfejscxe" path="res://UI/scenes/mineral_display.gd" id="8_i7qqy"]
 [ext_resource type="Texture2D" uid="uid://4g0fk5utjvwc" path="res://UI/images/shield_pip_full.png" id="9_3tbkv"]
@@ -567,7 +567,7 @@ anchor_bottom = 0.5
 offset_left = -259.99994
 offset_top = -260.0
 offset_right = 219.9993
-offset_bottom = 220.0
+offset_bottom = 240.99988
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
@@ -581,41 +581,52 @@ offset_top = 151.0
 offset_right = 474.0
 offset_bottom = 197.0
 theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
-text = "HEADLINE"
+text = "EARTH SAVED ONCE AGAIN!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="STORY1" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1555234226]
 layout_mode = 0
-offset_left = 165.0
-offset_top = 226.0
-offset_right = 471.0
-offset_bottom = 275.0
+offset_left = 162.99998
+offset_top = 235.99988
+offset_right = 469.0
+offset_bottom = 284.99988
 theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
 theme_override_font_sizes/normal_font_size = 8
-text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+text = "The R.E.v.O.L.Ve.R. program has saved the Earth from certain destruction once again! The Earth Republic Council will convene shortly to allocate the collected minerals towards new defense upgrades."
 scroll_active = false
 
 [node name="STORY2" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1374862176]
 layout_mode = 0
-offset_left = 165.0
-offset_top = 298.0
-offset_right = 471.0
-offset_bottom = 347.0
+offset_left = 162.99998
+offset_top = 306.99988
+offset_right = 469.0
+offset_bottom = 355.99988
 theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
 theme_override_font_sizes/normal_font_size = 8
-text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+text = "Earth Republic celebrates 30 years since it's founding. After the first catasrophic asteroid impact 32 years ago, and the ensuing Blood War, a new Planetary Government was formed. More on pg. 10"
 scroll_active = false
 
 [node name="STORY3" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1666848574]
 layout_mode = 0
-offset_left = 165.0
-offset_top = 370.0
-offset_right = 471.0
-offset_bottom = 419.0
+offset_left = 163.99998
+offset_top = 381.99988
+offset_right = 470.0
+offset_bottom = 430.99988
 theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
 theme_override_font_sizes/normal_font_size = 8
-text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
+text = "Look I was gonna have a bunch of news articles, there would be a new one after each round. But who has time for that? And I'm not gonna cut it; did you see the spin animation? I can't bring myself to get rid of it."
+scroll_active = false
+
+[node name="STORY4" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Paper/Control/TextureRect" unique_id=1305514988]
+layout_mode = 0
+offset_left = 163.99998
+offset_top = 453.99988
+offset_right = 470.0
+offset_bottom = 499.99988
+theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 1)
+theme_override_font_sizes/normal_font_size = 8
+text = "But basically after a catastrophic asteroid impact, the Earth underwent a revolution and banded together against the new threats from space. Consider yourself LORE DUMPED."
 scroll_active = false
 
 [node name="Shop" type="Control" parent="SHOP/MarginContainer/Panel" unique_id=1450774041]
@@ -700,11 +711,21 @@ text = "RESTORE SHIELD: 250♦"
 [node name="TextureButton" type="TextureRect" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2/BuyShield" unique_id=375904747]
 texture_filter = 1
 layout_mode = 0
-offset_left = 139.775
-offset_top = 35.0
-offset_right = 229.775
-offset_bottom = 125.0
+offset_left = 96.0
+offset_top = 34.0
+offset_right = 186.0
+offset_bottom = 124.0
 texture = ExtResource("10_ykv86")
+
+[node name="shield_label" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2/BuyShield" unique_id=1409471356]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 54.0
+offset_right = 298.0
+offset_bottom = 94.0
+text = "3/3"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="VSeparator" type="VSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2" unique_id=1294763610]
 layout_mode = 2
@@ -719,11 +740,21 @@ text = "ADD SATELLITE: 100♦"
 [node name="TextureButton" type="TextureRect" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2/Buy Satellite" unique_id=915155884]
 texture_filter = 1
 layout_mode = 0
-offset_left = 139.775
-offset_top = 35.0
-offset_right = 229.775
-offset_bottom = 125.0
+offset_left = 84.0
+offset_top = 30.0
+offset_right = 174.0
+offset_bottom = 120.0
 texture = ExtResource("11_ykv86")
+
+[node name="sat_label" type="RichTextLabel" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2/Buy Satellite" unique_id=1282990787]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 59.0
+offset_right = 294.0
+offset_bottom = 99.0
+text = "50/50"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="HSeparator3" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1998432374]
 layout_mode = 2
