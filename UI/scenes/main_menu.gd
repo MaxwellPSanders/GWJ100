@@ -5,6 +5,7 @@ extends Control
 @onready var back : Button = $credits/BACK
 @onready var menu_container = $MarginContainer
 @onready var credits_container = $credits
+@export var is_game_over : bool = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -13,7 +14,11 @@ func _ready():
 	back.button_up.connect(_on_back)
 
 func _on_play():
-	SceneTransition.change_scene("res://node_2d.tscn")
+	if is_game_over:
+		Globals.reset_game()
+		SceneTransition.change_scene("res://UI/scenes/main_menu.tscn")
+	else:
+		SceneTransition.change_scene("res://node_2d.tscn")
 
 func _on_credits():
 	menu_container.visible = false

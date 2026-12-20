@@ -23,6 +23,11 @@ var shields_display : ShieldsDisplay
 
 var shields : int = 3
 
+func reset_game():
+	#anything that needs to be restored to a default value should be restored here.
+	minerals_count = 0
+	shields = 3
+
 func _physics_process(delta):
 	#mocking up the game sequencing using numbers to advance
 	pass
@@ -33,7 +38,8 @@ func _physics_process(delta):
 			in_shop = true
 			reset_cursor()
 			shop_ui.to_news()
-
+	if Input.is_action_just_pressed("2"):
+		damage()
 func _ready():
 	pass
 	#Input.set_custom_mouse_cursor()

@@ -26,12 +26,14 @@ func _ready():
 	else:
 		print("NO WEAPONS ON EARTH " + self.name)
 		
-	self.body_entered.connect(_damage)
+	self.area_entered.connect(_on_body_entered)
 
-func _damage(body):
-	print('hello')
+func _on_body_entered(body: Area2D) -> void:
+	print(body, " entered")
 	if body is Asteroid:
-		Globals.damage()
+		if !body.destroyed:
+			body.destroy()
+			Globals.damage()
 
 func init_satellites():
 	for sat in satellites:
