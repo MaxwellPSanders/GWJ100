@@ -15,6 +15,7 @@ func _ready() -> void:
 func _on_hit(body: Node2D):
 	if body is Asteroid:
 		body.hit(damage)
+		self.queue_free()
 
 func _physics_process(delta):
 	self.global_position += velocity*delta
