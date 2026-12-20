@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dbdijox52nagc"]
 
 [ext_resource type="PackedScene" uid="uid://51nqba8453x3" path="res://bodies/earth/Earth.tscn" id="1_0e48y"]
-[ext_resource type="PackedScene" uid="uid://ckypii4pdgq8j" path="res://bodies/asteroid/asteroid.tscn" id="2_0e48y"]
 [ext_resource type="PackedScene" uid="uid://ehdfgnbaxt6n" path="res://UI/scenes/game_interface.tscn" id="3_epypp"]
 [ext_resource type="Script" uid="uid://b2myymg5p6mdg" path="res://UI/scenes/bg_scroll.gd" id="4_kdubu"]
 [ext_resource type="Texture2D" uid="uid://vahk4deh1hqj" path="res://assets/stellar_bodies/space_backgrounds/Red3.png" id="5_d21ai"]
+[ext_resource type="Script" uid="uid://coi04cwwhlaio" path="res://asteroid_spawner.gd" id="5_kdubu"]
 [ext_resource type="Texture2D" uid="uid://mub6yrmb5ksn" path="res://assets/stellar_bodies/space_backgrounds/YellowStars.png" id="6_rj586"]
 
 [node name="Node2D" type="Node2D" unique_id=894151698]
@@ -86,9 +86,8 @@ expand_mode = 3
 num_satellites = 2
 sat_dist_from_earth = 100.0
 
-[node name="Asteroid" parent="." unique_id=1792046162 instance=ExtResource("2_0e48y")]
-position = Vector2(-92, -114)
-scale = Vector2(0.26, 0.26)
+[node name="AsteroidSpawner" type="Node2D" parent="Earth" unique_id=370601917]
+script = ExtResource("5_kdubu")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=40491100]
 
