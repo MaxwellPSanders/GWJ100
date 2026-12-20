@@ -26,6 +26,8 @@ func _ready():
 		print("NO WEAPONS ON EARTH " + self.name)
 		
 	self.area_entered.connect(_on_body_entered)
+	
+	Globals.generate_level.emit()
 
 func _on_body_entered(body: Area2D) -> void:
 	print(body, " entered")
@@ -61,6 +63,10 @@ func init_satellites():
 		satellite_holder.add_child(sat)
 
 func _process(delta):
+	if $AsteroidSpawner.get_child_count() == 0 and Globals.level_began and $AsteroidSpawner.asteroids_left == 0:
+		Globals.level_began = false
+		Globals.go_to_shop()
+	
 	#none of this needs to be active during shop phase
 	if !Globals.in_shop:
 		var mouse_pos = get_global_mouse_position()

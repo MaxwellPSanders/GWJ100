@@ -3,14 +3,28 @@ extends Node2D
 var asteroid = preload("res://bodies/asteroid/asteroid.tscn")
 @export var spawn_distance = 505
 
-var spawn_timer
+var asteroids_left = 0 
+var spawn_timer_max = 3
+var spawn_timer = spawn_timer_max
 
 func _ready():
-	for i in range(20):
-		spawn_asteroid(true,randf_range(0.7,1.4),randi_range(2,5),20, randf_range(0.8,10), 0,randf() * TAU)
+	Globals.generate_level.connect(generate_level)
+	#for i in range(20):
+	#	spawn_asteroid(true,randf_range(0.7,1.4),randi_range(2,5),20, randf_range(0.8,10), 0,randf() * TAU)
 	#spawn_asteroid(true,randf_range(0.7,1.4),randi_range(2,5),20, randf_range(0.8,10), randf_range(1,2),randf() * TAU)
 	#spawn_asteroid(false,randf_range(0.7,1.4),randi_range(2,5),randf_range(0.5,1), randf_range(0.8,10), randf_range(1,2),randf() * TAU)
 	#spawn_asteroid(true,randf_range(0.7,1.4),randi_range(2,5),randf_range(0.5,1), randf_range(0.8,10), randf_range(1,2),randf() * TAU)
+
+func _physics_process(delta):
+	if spawn_timer <= 0 and asteroids_left > 0:
+		spawn_asteroid(randi()%2,randf_range(0.7,1.4),randi_range(2,2+Globals.current_level*3),randf_range(0.5,0.90),randf_range(0.8,1+Globals.current_level*2), randf_range(1,1+Globals.current_level*0.1),randf() * TAU)
+		spawn_timer = randf_range(0.5, spawn_timer_max)
+		asteroids_left -= 1
+	spawn_timer -= delta
+		
+func generate_level():
+	asteroids_left = Globals.current_level*5
+	Globals.level_began = true
 
 func spawn_asteroid(clockwise:bool, size:float, hit_points:int, orbital_speed_scale:float, falling_speed_initial_scale:float, falling_speed_mod_scale:float, initial_angle:float):
 	var new_sat : Asteroid = asteroid.instantiate()

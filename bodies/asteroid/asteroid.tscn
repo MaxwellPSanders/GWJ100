@@ -41,5 +41,5 @@ one_shot = true
 
 [node name="Explosion" type="AudioStreamPlayer" parent="." unique_id=367600278]
 stream = ExtResource("4_3nmor")
-volume_db = -30.0
-pitch_scale = 0.7
+volume_db = -35.0
+pitch_scale = 0.4
