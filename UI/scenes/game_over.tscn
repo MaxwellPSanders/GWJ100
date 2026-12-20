@@ -280,6 +280,12 @@ layout_mode = 2
 theme_override_constants/separation = 30
 theme_override_styles/separator = SubResource("StyleBoxEmpty_3yjjd")
 
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1029283532]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+text = "THE EARTH WAS DESTROYED."
+fit_content = true
+
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=893076941]
 layout_mode = 2
 theme_override_constants/separation = 30
@@ -461,7 +467,6 @@ scale = Vector2(2.454545, 2.4545448)
 texture = ExtResource("17_6hao8")
 
 [node name="EarthSprite" parent="." unique_id=15668670 instance=ExtResource("16_6ouv1")]
-visible = false
 position = Vector2(783, 562)
 scale = Vector2(3.2330747, 3.2330747)
 

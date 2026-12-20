@@ -1,5 +1,5 @@
 class_name Earth
-extends StaticBody2D
+extends Area2D
 
 @onready var satellite_holder = $SatelliteOrbiter
 var satellite_scene : PackedScene = preload("res://bodies/earth/satellite.tscn")
@@ -25,6 +25,12 @@ func _ready():
 		active_weapon = 0
 	else:
 		print("NO WEAPONS ON EARTH " + self.name)
+		
+	self.body_entered.connect(_damage)
+
+func _damage(body):
+	if body is Asteroid:
+		Globals.damage()
 
 func init_satellites():
 	for sat in satellites:

@@ -23,9 +23,6 @@ var destroyed : bool = false
 @onready var disappear_timer: Timer = $DisappearTimer
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
-func _damage_earth():
-	Globals.damage()
-
 func hit(dmg : int):
 	hit_points -= dmg
 	#possible secondary effects like slowing?
