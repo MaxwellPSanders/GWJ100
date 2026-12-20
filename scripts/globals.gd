@@ -32,6 +32,10 @@ var red_purchased : int = 0
 var green_purchased : int = 0
 var blue_purchased : int = 0
 
+var current_level : int = 1
+var level_began : bool = false
+signal generate_level
+
 func reset_game():
 	#anything that needs to be restored to a default value should be restored here.
 	minerals_count = 0
@@ -43,16 +47,19 @@ func reset_game():
 	green_purchased = 0
 	blue_purchased = 0
 
+func go_to_shop():
+	current_level += 1
+	if shop_ui != null:
+		print("entering store phase")
+		#we should clear all active asteroids (projectiles will clear themselves during shop time)
+		in_shop = true
+		reset_cursor()
+		shop_ui.to_news()
+
 func _physics_process(delta):
 	#mocking up the game sequencing using numbers to advance
 	pass
-	if Input.is_action_just_pressed("1"):
-		if shop_ui != null:
-			print("entering store phase")
-			#we should clear all active asteroids (projectiles will clear themselves during shop time)
-			in_shop = true
-			reset_cursor()
-			shop_ui.to_news()
+
 	#if Input.is_action_just_pressed("2"):
 	#	damage()
 func _ready():

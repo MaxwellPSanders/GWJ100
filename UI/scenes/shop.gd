@@ -72,6 +72,7 @@ func _shop_to_next():
 		Globals.in_shop = false
 		Globals.earth.init_satellites()
 		Globals.weapon_select.refresh_weapons()
+		Globals.generate_level.emit()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
