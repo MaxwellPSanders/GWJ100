@@ -21,6 +21,8 @@ var in_shop : bool = false
 var minerals_display : MineralsDisplay
 var shields_display : ShieldsDisplay
 var weapon_select : WeaponSelect
+var music : AudioStreamPlayer
+var laser_on : bool = true
 
 var shields : int = 3
 

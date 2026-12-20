@@ -12,6 +12,11 @@ func _ready():
 	play.button_up.connect(_on_play)
 	credits.button_up.connect(_on_credits)
 	back.button_up.connect(_on_back)
+	if is_game_over:
+		$MarginContainer/VBoxContainer/RichTextLabel.text = "THE EARTH WAS DESTROYED AFTER SURVIVING " + str(Globals.current_level-1) + " WAVES OF ASTEROIDS."
+	else:
+		$MarginContainer/VBoxContainer/HOWTO.button_up.connect(_on_howto)
+		$howto/BACK.button_up.connect(_on_howto_back)
 
 func _on_play():
 	if is_game_over:
@@ -20,9 +25,18 @@ func _on_play():
 	else:
 		SceneTransition.change_scene("res://node_2d.tscn")
 
+func _on_howto():
+	menu_container.visible = false
+	$howto.visible = true
+
 func _on_credits():
 	menu_container.visible = false
 	credits_container.visible = true
+
+func _on_howto_back():
+	menu_container.visible = true
+	$howto.visible = false
+	
 
 func _on_back():
 	menu_container.visible = true

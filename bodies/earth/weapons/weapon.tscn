@@ -3,12 +3,13 @@
 [ext_resource type="Script" uid="uid://b7lm6f4nl7os" path="res://bodies/earth/weapons/weapon.gd" id="1_3w424"]
 [ext_resource type="PackedScene" uid="uid://cdmwoh315hvu3" path="res://bodies/earth/weapons/missile.tscn" id="2_3kgkf"]
 [ext_resource type="AudioStream" uid="uid://b36rwc6r6abir" path="res://assets/audio/missile.wav" id="3_cfrgs"]
+[ext_resource type="Texture2D" uid="uid://db80y4vc21u6l" path="res://assets/32_shadow/Cursor-2.png" id="3_jkelm"]
 
 [node name="Weapon" type="Node2D" unique_id=1269192669]
 script = ExtResource("1_3w424")
 PROJECTILE = ExtResource("2_3kgkf")
 name_label = "MISSILES"
-cursor_image = ExtResource("3_cfrgs")
+cursor_image = ExtResource("3_jkelm")
 
 [node name="Cooldown" type="Timer" parent="." unique_id=1989639896]
 one_shot = true

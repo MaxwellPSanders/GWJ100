@@ -357,7 +357,7 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_3yjjd")
 [node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1029283532]
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
-text = "THE EARTH WAS DESTROYED."
+text = "THE EARTH WAS DESTROYED AFTER SURVIVING"
 fit_content = true
 
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=893076941]

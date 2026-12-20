@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://bmre16i0d77gt" path="res://bodies/earth/weapons/satellite.png" id="11_ykv86"]
 [ext_resource type="PackedScene" uid="uid://e7l8uejiqvhd" path="res://UI/scenes/green_item.tscn" id="13_cx22r"]
 [ext_resource type="PackedScene" uid="uid://ceg2hh3gth6o3" path="res://UI/scenes/blue_item.tscn" id="14_e7yh3"]
+[ext_resource type="Script" uid="uid://cuojdymdcdm66" path="res://UI/scenes/music_check.gd" id="16_afa0y"]
+[ext_resource type="Script" uid="uid://boscnudl0udm6" path="res://UI/scenes/lasers_check.gd" id="17_h0rni"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kdubu"]
 radius = 489.00922
@@ -849,3 +851,22 @@ theme_override_colors/default_color = Color(0.32156864, 0.32156864, 0.32941177, 
 theme_override_font_sizes/normal_font_size = 8
 text = "LOREM IPSUM BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH"
 scroll_active = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=666283746]
+layout_mode = 0
+offset_left = -524.0
+offset_top = 476.0
+offset_right = -289.0
+offset_bottom = 538.0
+
+[node name="music" type="CheckBox" parent="VBoxContainer" unique_id=1606863939]
+layout_mode = 2
+button_pressed = true
+text = "MUSIC"
+script = ExtResource("16_afa0y")
+
+[node name="lasers" type="CheckBox" parent="VBoxContainer" unique_id=2049572840]
+layout_mode = 2
+button_pressed = true
+text = "LASER SIGHTS"
+script = ExtResource("17_h0rni")

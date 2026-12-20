@@ -26,4 +26,4 @@ billboard = false
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=218363627]
 stream = ExtResource("4_2pc35")
-volume_db = -25.0
+volume_db = -45.0

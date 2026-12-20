@@ -27,11 +27,14 @@ func is_mouse_in_area() -> bool:
 	
 func _physics_process(delta):
 	sprite.rotation = -(self.global_position-self.get_parent().global_position).angle()
-	sights.set_point_position(1, Vector2(0,0))
+	if Globals.laser_on:
+		sights.set_point_position(1, Vector2(0,0))
 	has_mouse = is_mouse_in_area()
 
 func handle_pointer(dir : Vector2, primary : bool):
-	if primary:
+	if !Globals.laser_on:
+		sights.modulate = Color.TRANSPARENT
+	elif primary:
 		sights.width = 100
 		sights.modulate = Color.RED
 	else:
