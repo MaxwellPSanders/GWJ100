@@ -23,7 +23,7 @@ func _ready():
 	set_prices()
 	
 func set_prices():
-	shield_price = 25 + 25*Globals.shields_bought
+	shield_price = 15 + 10*Globals.shields_bought
 	satellite_price = 10 + 10*(Globals.num_satellites-3)
 	buy_shield_button.text = "RESTORE SHIELD: " + str(shield_price) + "♦"
 	shield_label.text = str(Globals.shields) + "/3"
@@ -37,12 +37,17 @@ func _buy_shield():
 		Globals.minerals_count -= shield_price
 		Globals.shields += 1
 		#play purchase noise
+		Globals.earth.audio_stream_player.pitch_scale = 1.0
+		Globals.earth.audio_stream_player.play()
 		Globals.shields_display.set_shields()
 		shield_label.text = str(Globals.shields) + "/3"
 		set_prices()
+		Globals.minerals_display.update(Globals.minerals_count)
 	else:
 		print("not buying shield")
 		pass
+		Globals.earth.audio_stream_player.pitch_scale = 0.5
+		Globals.earth.audio_stream_player.play()
 		#play failed purchase noise
 
 func _buy_satellite():
@@ -53,11 +58,16 @@ func _buy_satellite():
 		Globals.num_satellites += 1
 		sat_label.text = str(Globals.num_satellites) + "/50"
 		#play purchase noise
+		Globals.earth.audio_stream_player.pitch_scale = 1.0
+		Globals.earth.audio_stream_player.play()
 		set_prices()
+		Globals.minerals_display.update(Globals.minerals_count)
 	else:
 		print("not buying sat")
 		pass
 		#play failed purchase noise
+		Globals.earth.audio_stream_player.pitch_scale = 0.5
+		Globals.earth.audio_stream_player.play()
 
 func to_news():
 	anim.play("spin_in")

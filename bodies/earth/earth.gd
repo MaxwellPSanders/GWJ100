@@ -14,6 +14,7 @@ var active_weapon : int = 0
 
 signal weapon_changed
 signal weapon_added
+@onready var audio_stream_player = $AudioStreamPlayer
 
 func _ready():
 	Globals.earth = self

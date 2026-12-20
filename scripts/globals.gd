@@ -29,7 +29,7 @@ var num_satellites : int = 3
 var red_purchased : int = 0
 var green_purchased : int = 0
 var blue_purchased : int = 1
-var minerals_count : int = 100000
+var minerals_count : int = 0
 
 var current_level : int = 1
 var level_began : bool = false
@@ -37,7 +37,7 @@ signal generate_level
 
 func reset_game():
 	#anything that needs to be restored to a default value should be restored here.
-	minerals_count = 100000
+	minerals_count = 0
 	shields = 3
 	num_satellites = 3
 	shields_bought = 0
@@ -68,6 +68,8 @@ func collect_minerals(value : int):
 	print("minerals: ", minerals_count)
 	minerals_display.update(minerals_count)
 	#play collection sfx here
+	earth.audio_stream_player.pitch_scale = 2.0
+	earth.audio_stream_player.play()
 
 func connect_mouse_target_zone():
 	mouse_target_zone.mouse_entered.connect(_mouse_enterted)

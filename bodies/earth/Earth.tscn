@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bnhiheun516ie" path="res://assets/stellar_bodies/earth/earth_sprite.tscn" id="1_qofhy"]
 [ext_resource type="Script" uid="uid://dt1dn5jxrhflu" path="res://bodies/earth/earth.gd" id="1_y0tny"]
 [ext_resource type="Script" uid="uid://ctlrd0i4f8v14" path="res://UI/scenes/orbiter.gd" id="3_vcvmu"]
+[ext_resource type="AudioStream" uid="uid://ijck83lj28ic" path="res://assets/audio/blipSelect.wav" id="4_2pc35"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y0tny"]
 radius = 27.0
@@ -22,3 +23,7 @@ scale = Vector2(0.30930308, 0.30930308)
 script = ExtResource("3_vcvmu")
 orbit_speed = 1.0
 billboard = false
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=218363627]
+stream = ExtResource("4_2pc35")
+volume_db = -25.0
