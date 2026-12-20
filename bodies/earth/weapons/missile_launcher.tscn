@@ -2,12 +2,11 @@
 
 [ext_resource type="Script" uid="uid://c0gppkp2ahvvj" path="res://bodies/earth/weapons/missile_launcher.gd" id="1_yp7os"]
 [ext_resource type="PackedScene" uid="uid://cdmwoh315hvu3" path="res://bodies/earth/weapons/projectile.tscn" id="2_28wbx"]
-[ext_resource type="Texture2D" uid="uid://cto7b8s630tix" path="res://assets/32_shadow/Cursor-0.png" id="3_jonws"]
 
 [node name="Weapon" type="Node2D" unique_id=1269192669]
 script = ExtResource("1_yp7os")
 PROJECTILE = ExtResource("2_28wbx")
-cursor_image = ExtResource("3_jonws")
+name_label = "MISSILES"
 laser_guided = true
 
 [node name="Cooldown" type="Timer" parent="." unique_id=1989639896]

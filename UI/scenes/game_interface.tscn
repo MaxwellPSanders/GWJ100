@@ -6,6 +6,13 @@
 [ext_resource type="Script" uid="uid://dhmfupfcqcmke" path="res://UI/scenes/mouse_target_zone.gd" id="4_hyvuk"]
 [ext_resource type="Script" uid="uid://r71jlgg77jym" path="res://UI/scenes/shop.gd" id="4_mta6e"]
 [ext_resource type="Theme" uid="uid://e3vsuy7e3h8d" path="res://UI/UI_Theme.tres" id="5_mta6e"]
+[ext_resource type="Script" uid="uid://bhnm2p1nvrx7n" path="res://UI/scenes/shields_display.gd" id="5_q3o84"]
+[ext_resource type="PackedScene" uid="uid://bmutu8m4kblgm" path="res://UI/scenes/item.tscn" id="7_4btk2"]
+[ext_resource type="Texture2D" uid="uid://cm0jod6d3and1" path="res://UI/images/shield_pip_empty.png" id="7_xipaj"]
+[ext_resource type="Script" uid="uid://swpajfejscxe" path="res://UI/scenes/mineral_display.gd" id="8_i7qqy"]
+[ext_resource type="Texture2D" uid="uid://4g0fk5utjvwc" path="res://UI/images/shield_pip_full.png" id="9_3tbkv"]
+[ext_resource type="Texture2D" uid="uid://rmt4qxlmveon" path="res://UI/images/shield_icon.png" id="10_ykv86"]
+[ext_resource type="Texture2D" uid="uid://bmre16i0d77gt" path="res://bodies/earth/weapons/satellite.png" id="11_ykv86"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kdubu"]
 radius = 489.00922
@@ -270,6 +277,8 @@ _data = {
 &"spin_in": SubResource("Animation_daj7d")
 }
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4btk2"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5jom"]
 bg_color = Color(0, 0, 0, 1)
 border_width_left = 10
@@ -284,9 +293,12 @@ corner_radius_bottom_left = 20
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g5jom"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ykv86"]
+
 [node name="GameInterface" type="Control" unique_id=1433403699]
 layout_mode = 3
 anchors_preset = 0
+mouse_filter = 2
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1471030049]
 texture_filter = 1
@@ -307,10 +319,10 @@ texture = ExtResource("1_baeso")
 
 [node name="Weapons" type="VBoxContainer" parent="." unique_id=917750143]
 layout_mode = 0
-offset_left = 363.0
-offset_top = 351.0
-offset_right = 522.0
-offset_bottom = 522.0
+offset_left = 372.245
+offset_top = 363.1
+offset_right = 518.52
+offset_bottom = 512.81
 script = ExtResource("2_g5jom")
 
 [node name="MouseTargetZone" type="Area2D" parent="." unique_id=577394167]
@@ -322,6 +334,137 @@ shape = SubResource("CircleShape2D_kdubu")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=366067844]
 root_node = NodePath("../SHOP/MarginContainer/Panel")
 libraries/ = SubResource("AnimationLibrary_mta6e")
+
+[node name="MINERALS" type="Panel" parent="." unique_id=734193327]
+layout_mode = 0
+offset_left = 287.0
+offset_top = -505.0
+offset_right = 512.79
+offset_bottom = -453.76
+theme_override_styles/panel = SubResource("StyleBoxEmpty_4btk2")
+script = ExtResource("8_i7qqy")
+
+[node name="MarginContainer" type="MarginContainer" parent="MINERALS" unique_id=424102719]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 9
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_right = 9
+theme_override_constants/margin_bottom = 9
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MINERALS/MarginContainer" unique_id=1180888470]
+layout_mode = 2
+
+[node name="LABEL" type="RichTextLabel" parent="MINERALS/MarginContainer/HBoxContainer" unique_id=611719538]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.8862745, 1, 0.7176471, 1)
+theme_override_font_sizes/normal_font_size = 11
+text = "MINERALS:"
+fit_content = true
+vertical_alignment = 1
+
+[node name="COUNT" type="RichTextLabel" parent="MINERALS/MarginContainer/HBoxContainer" unique_id=642260025]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.8862745, 1, 0.7176471, 1)
+text = "00000♦"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="SHIELDS" type="Control" parent="." unique_id=1436334976]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("5_q3o84")
+
+[node name="ShieldPip1" type="Control" parent="SHIELDS" unique_id=191719850]
+anchors_preset = 0
+offset_left = -329.80646
+offset_top = -471.01242
+offset_right = -329.80646
+offset_bottom = -471.01242
+
+[node name="ShieldPipTex" type="TextureRect" parent="SHIELDS/ShieldPip1" unique_id=1449300782]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.5
+offset_top = -32.5
+offset_right = 32.5
+offset_bottom = 32.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9_3tbkv")
+
+[node name="ShieldPip2" type="Control" parent="SHIELDS" unique_id=1028356880]
+anchors_preset = 0
+offset_left = -406.5864
+offset_top = -406.5864
+offset_right = -406.5864
+offset_bottom = -406.5864
+
+[node name="ShieldPipTex" type="TextureRect" parent="SHIELDS/ShieldPip2" unique_id=1757469492]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.5
+offset_top = -32.5
+offset_right = 32.5
+offset_bottom = 32.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9_3tbkv")
+
+[node name="ShieldPip3" type="Control" parent="SHIELDS" unique_id=770525252]
+anchors_preset = 0
+offset_left = -471.01242
+offset_top = -329.80646
+offset_right = -471.01242
+offset_bottom = -329.80646
+
+[node name="ShieldPipTex" type="TextureRect" parent="SHIELDS/ShieldPip3" unique_id=450425258]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.5
+offset_top = -32.5
+offset_right = 32.5
+offset_bottom = 32.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_xipaj")
+
+[node name="ShieldIcon" type="Sprite2D" parent="SHIELDS" unique_id=1856112724]
+texture_filter = 1
+position = Vector2(-479, -483.99997)
+rotation = -0.7853982
+scale = Vector2(1.7857143, 1.7857143)
+texture = ExtResource("10_ykv86")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="SHIELDS/ShieldIcon" unique_id=1439038231]
+offset_left = -55.833168
+offset_top = 17.81908
+offset_right = 73.38683
+offset_bottom = 57.81908
+text = "SHIELDS"
 
 [node name="SHOP" type="Panel" parent="." unique_id=673299811]
 visible = false
@@ -336,6 +479,7 @@ offset_right = 540.0
 offset_bottom = 540.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 script = ExtResource("4_mta6e")
 
 [node name="MarginContainer" type="MarginContainer" parent="SHOP" unique_id=1678476411]
@@ -510,7 +654,80 @@ horizontal_alignment = 1
 
 [node name="HSeparator2" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=270850920]
 layout_mode = 2
-theme_override_constants/separation = 751
+theme_override_constants/separation = 133
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
+
+[node name="ITEMS" type="HBoxContainer" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1165255484]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ITEM" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=1997794781 instance=ExtResource("7_4btk2")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 17
+color = Color(1, 0, 0, 1)
+
+[node name="ITEM2" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=2121320156 instance=ExtResource("7_4btk2")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 17
+color = Color(0, 1, 0, 1)
+
+[node name="ITEM3" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=1178011299 instance=ExtResource("7_4btk2")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 17
+color = Color(0, 0, 1, 1)
+
+[node name="HSeparator5" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1882205575]
+layout_mode = 2
+theme_override_constants/separation = 49
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
+
+[node name="MarginContainer" type="MarginContainer" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1100126406]
+layout_mode = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 35
+
+[node name="ITEMS2" type="HBoxContainer" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer" unique_id=1256106847]
+layout_mode = 2
+
+[node name="BuyShield" type="Button" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2" unique_id=1363122897]
+layout_mode = 2
+size_flags_horizontal = 19
+text = "RESTORE SHIELD: 250♦"
+
+[node name="TextureButton" type="TextureRect" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2/BuyShield" unique_id=375904747]
+texture_filter = 1
+layout_mode = 0
+offset_left = 139.775
+offset_top = 35.0
+offset_right = 229.775
+offset_bottom = 125.0
+texture = ExtResource("10_ykv86")
+
+[node name="VSeparator" type="VSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2" unique_id=1294763610]
+layout_mode = 2
+theme_override_constants/separation = 35
+theme_override_styles/separator = SubResource("StyleBoxEmpty_ykv86")
+
+[node name="Buy Satellite" type="Button" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2" unique_id=880610181]
+layout_mode = 2
+size_flags_horizontal = 19
+text = "ADD SATELLITE: 100♦"
+
+[node name="TextureButton" type="TextureRect" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/MarginContainer/ITEMS2/Buy Satellite" unique_id=915155884]
+texture_filter = 1
+layout_mode = 0
+offset_left = 139.775
+offset_top = 35.0
+offset_right = 229.775
+offset_bottom = 125.0
+texture = ExtResource("11_ykv86")
+
+[node name="HSeparator3" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1998432374]
+layout_mode = 2
+theme_override_constants/separation = 152
 theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
 
 [node name="NEXT" type="Button" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=149253840]
@@ -518,6 +735,11 @@ layout_mode = 2
 theme = ExtResource("5_mta6e")
 text = "NEXT WAVE"
 flat = true
+
+[node name="HSeparator4" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=998163431]
+layout_mode = 2
+theme_override_constants/separation = 33
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g5jom")
 
 [node name="Control" type="Control" parent="SHOP/MarginContainer/Panel/Shop" unique_id=1259997292]
 layout_mode = 1

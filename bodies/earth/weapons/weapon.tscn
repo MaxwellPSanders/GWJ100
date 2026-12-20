@@ -6,7 +6,7 @@
 [node name="Weapon" type="Node2D" unique_id=1269192669]
 script = ExtResource("1_3w424")
 PROJECTILE = ExtResource("2_3kgkf")
-name_label = "Missiles"
+name_label = "MISSILES"
 
 [node name="Cooldown" type="Timer" parent="." unique_id=1989639896]
 one_shot = true

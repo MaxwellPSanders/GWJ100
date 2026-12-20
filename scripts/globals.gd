@@ -18,6 +18,10 @@ var weapon_scenes : Array[PackedScene] = [
 var mouse_target_zone : Area2D
 var mouse_in_firing_area : bool = false
 var in_shop : bool = false
+var minerals_display : MineralsDisplay
+var shields_display : ShieldsDisplay
+
+var shields : int = 3
 
 func _physics_process(delta):
 	#mocking up the game sequencing using numbers to advance
@@ -36,7 +40,10 @@ func _ready():
 
 func collect_minerals(value : int):
 	minerals_count += value
+	#cap minerals
+	minerals_count = clampi(minerals_count, 0, 99999)
 	print("minerals: ", minerals_count)
+	minerals_display.update(minerals_count)
 	#play collection sfx here
 
 func connect_mouse_target_zone():
@@ -56,3 +63,15 @@ func _mouse_exited():
 
 func reset_cursor():
 	Input.set_custom_mouse_cursor(default_cursor,0, Vector2.ONE*2)
+
+
+func damage():
+	if shields > 0:
+		shields -= 1
+		shields_display.set_shields()
+	else:
+		game_over()
+
+func game_over():
+	print("EARTH WAS DESTROYED")
+	SceneTransition.change_scene("res://UI/scenes/game_over.tscn")
