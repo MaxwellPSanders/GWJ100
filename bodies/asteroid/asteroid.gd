@@ -1,12 +1,12 @@
 class_name Asteroid
 extends Area2D
 
-@export var orbital_velocity = 0.02
-@export var falling_velocity = 5
+@export var orbital_velocity = 0.01
+@export var falling_velocity = 1
 var current_angle : float = 0
 
 var orbital_modifier = 1
-@export var falling_modifier = 100
+@export var falling_modifier = 1
 
 var clockwise = false
 
@@ -20,6 +20,7 @@ var destroyed : bool = false
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
 func hit(dmg : int):
+	$Explosion.play()
 	hit_points -= dmg
 	#possible secondary effects like slowing?
 	#hit sound

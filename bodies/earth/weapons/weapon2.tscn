@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b7lm6f4nl7os" path="res://bodies/earth/weapons/weapon.gd" id="1_au7hf"]
 [ext_resource type="PackedScene" uid="uid://cnjlkn3qaajmk" path="res://bodies/earth/weapons/blue_missile.tscn" id="2_og0qm"]
+[ext_resource type="AudioStream" uid="uid://cpvp42s44nwei" path="res://assets/audio/bluebeam.wav" id="3_xnwum"]
 
 [node name="Weapon" type="Node2D" unique_id=1269192669]
 script = ExtResource("1_au7hf")
@@ -11,3 +12,7 @@ name_label = "BLUE BEAM"
 [node name="Cooldown" type="Timer" parent="." unique_id=1303754227]
 wait_time = 0.1
 one_shot = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=42888194]
+stream = ExtResource("3_xnwum")
+volume_db = -30.0

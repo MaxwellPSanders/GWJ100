@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://vahk4deh1hqj" path="res://assets/stellar_bodies/space_backgrounds/Red3.png" id="5_d21ai"]
 [ext_resource type="Script" uid="uid://coi04cwwhlaio" path="res://asteroid_spawner.gd" id="5_kdubu"]
 [ext_resource type="Texture2D" uid="uid://mub6yrmb5ksn" path="res://assets/stellar_bodies/space_backgrounds/YellowStars.png" id="6_rj586"]
+[ext_resource type="AudioStream" uid="uid://bgp1wdjyjpurm" path="res://assets/audio/bg_music.mp3" id="7_d21ai"]
 
 [node name="Node2D" type="Node2D" unique_id=894151698]
 
@@ -95,3 +96,7 @@ script = ExtResource("5_kdubu")
 size_flags_horizontal = 22
 size_flags_vertical = 22
 metadata/_edit_lock_ = true
+
+[node name="BgMusic-AutoplayLater!" type="AudioStreamPlayer" parent="." unique_id=1668797999]
+stream = ExtResource("7_d21ai")
+volume_db = -65.0

@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://c4pe3m30emmtx" path="res://assets/stellar_bodies/asteroids/60.png" id="1_p0ukn"]
 [ext_resource type="Script" uid="uid://cmjvh1nchfd61" path="res://bodies/asteroid/asteroid.gd" id="2_gm5ib"]
 [ext_resource type="PackedScene" uid="uid://cssheugswytr4" path="res://bodies/asteroid/mineral.tscn" id="2_y8dbd"]
+[ext_resource type="AudioStream" uid="uid://dweq3o7sryere" path="res://assets/audio/explosion.wav" id="4_3nmor"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_q6r6c"]
 radius = 19.0
@@ -15,10 +16,9 @@ point_count = 2
 offsets = PackedFloat32Array(0, 0.83928573)
 colors = PackedColorArray(0.25521326, 0.50929475, 0.35339466, 1, 0, 0, 0, 0)
 
-[node name="Asteroid" type="Area2D" unique_id=323989925 node_paths=PackedStringArray("Tracer")]
+[node name="Asteroid" type="Area2D" unique_id=323989925]
 texture_filter = 1
 script = ExtResource("2_gm5ib")
-Tracer = NodePath("Line2D")
 mineral_scenes = Array[PackedScene]([ExtResource("2_y8dbd")])
 
 [node name="StaticBody2D" type="CollisionShape2D" parent="." unique_id=92568623]
@@ -38,3 +38,8 @@ antialiased = true
 [node name="DisappearTimer" type="Timer" parent="." unique_id=412993965]
 wait_time = 5.0
 one_shot = true
+
+[node name="Explosion" type="AudioStreamPlayer" parent="." unique_id=367600278]
+stream = ExtResource("4_3nmor")
+volume_db = -30.0
+pitch_scale = 0.7
