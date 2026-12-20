@@ -5,6 +5,7 @@ extends Node2D
 
 @export var PROJECTILE : PackedScene
 @onready var cooldown : Timer = $Cooldown
+@onready var sfx : AudioStreamPlayer = $AudioStreamPlayer
 @export var name_label : String = "Weapon"
 var can_fire : bool = true
 @export var unlocked : bool = false
@@ -19,6 +20,7 @@ func _on_cooldown():
 
 func fire(dir : Vector2):
 	if can_fire:
+		sfx.play()
 		var p = PROJECTILE.instantiate() as Projectile
 		p.global_position = self.global_position
 		Globals.earth.add_sibling(p)
