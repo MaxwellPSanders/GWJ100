@@ -26,6 +26,8 @@ grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 script = ExtResource("1_j4x8p")
+item_name = "FIRE RATE UP"
+color = Color(0, 1, 0, 1)
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1878622972]
 layout_mode = 1
@@ -46,7 +48,7 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 17
 size_flags_vertical = 3
-text = "1234567890"
+text = "FIRE RATE UP"
 fit_content = true
 horizontal_alignment = 1
 
@@ -83,14 +85,6 @@ offset_bottom = 960.0
 grow_horizontal = 2
 grow_vertical = 2
 flat = true
-
-[node name="DESCRIPTION" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1984697298]
-layout_mode = 2
-size_flags_horizontal = 17
-size_flags_vertical = 3
-text = "DESCRIPTION"
-fit_content = true
-horizontal_alignment = 1
 
 [node name="PRICE" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=2010369056]
 layout_mode = 2

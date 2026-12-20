@@ -30,7 +30,8 @@ func _add_weapon(label_name : String):
 	self.add_child(new_button)
 
 func _switch_weapon(w : int):
-	Globals.earth.active_weapon = w
-	buttons[highlight_index].button_pressed = false
-	highlight_index = w
-	buttons[highlight_index].button_pressed = true
+	if w < buttons.size():
+		Globals.earth.active_weapon = w
+		buttons[highlight_index].button_pressed = false
+		highlight_index = w
+		buttons[highlight_index].button_pressed = true

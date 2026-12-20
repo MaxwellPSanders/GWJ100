@@ -13,6 +13,8 @@
 [ext_resource type="Texture2D" uid="uid://4g0fk5utjvwc" path="res://UI/images/shield_pip_full.png" id="9_3tbkv"]
 [ext_resource type="Texture2D" uid="uid://rmt4qxlmveon" path="res://UI/images/shield_icon.png" id="10_ykv86"]
 [ext_resource type="Texture2D" uid="uid://bmre16i0d77gt" path="res://bodies/earth/weapons/satellite.png" id="11_ykv86"]
+[ext_resource type="PackedScene" uid="uid://e7l8uejiqvhd" path="res://UI/scenes/green_item.tscn" id="13_cx22r"]
+[ext_resource type="PackedScene" uid="uid://ceg2hh3gth6o3" path="res://UI/scenes/blue_item.tscn" id="14_e7yh3"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kdubu"]
 radius = 489.00922
@@ -675,20 +677,15 @@ size_flags_vertical = 3
 [node name="ITEM" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=1997794781 instance=ExtResource("7_4btk2")]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 17
-color = Color(1, 0, 0, 1)
+size_flags_vertical = 20
 
-[node name="ITEM2" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=2121320156 instance=ExtResource("7_4btk2")]
+[node name="ITEM2" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=578683874 instance=ExtResource("13_cx22r")]
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 17
-color = Color(0, 1, 0, 1)
+size_flags_horizontal = 6
 
-[node name="ITEM3" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=1178011299 instance=ExtResource("7_4btk2")]
+[node name="ITEM3" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer/ITEMS" unique_id=191787473 instance=ExtResource("14_e7yh3")]
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 17
-color = Color(0, 0, 1, 1)
+size_flags_horizontal = 6
 
 [node name="HSeparator5" type="HSeparator" parent="SHOP/MarginContainer/Panel/Shop/VBoxContainer" unique_id=1882205575]
 layout_mode = 2
