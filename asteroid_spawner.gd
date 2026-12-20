@@ -17,7 +17,15 @@ func _ready():
 
 func _physics_process(delta):
 	if spawn_timer <= 0 and asteroids_left > 0:
-		spawn_asteroid(randi()%2,randf_range(0.7,1.4),randi_range(2,2+Globals.current_level*3),randf_range(0.5,0.90),randf_range(0.8,1+Globals.current_level*2), randf_range(1,1+Globals.current_level*0.1),randf() * TAU)
+		
+		spawn_asteroid(randi()%2,#do not change
+		randf_range(0.7,1.4),#size
+		randi_range(2,2+Globals.current_level*3),#hit points
+		randf_range(0.5,0.90),#speed of orbit
+		randf_range(0.8,1+Globals.current_level*2), #initial speed of descent
+		randf_range(1,1+Globals.current_level*0.1), #gravity acceleration
+		randf() * TAU)#do not change
+		
 		spawn_timer = randf_range(0.5, spawn_timer_max)
 		asteroids_left -= 1
 	spawn_timer -= delta
