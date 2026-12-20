@@ -99,5 +99,5 @@ metadata/_edit_lock_ = true
 
 [node name="BgMusic-AutoplayLater!" type="AudioStreamPlayer" parent="." unique_id=1668797999]
 stream = ExtResource("7_d21ai")
-volume_db = -65.0
+volume_db = -60.0
 autoplay = true
