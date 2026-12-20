@@ -43,7 +43,8 @@ func reset_game():
 	shields_bought = 0
 	red_purchased = 0
 	green_purchased = 0
-	blue_purchased = 1
+	blue_purchased = 3
+	current_level = 1
 
 func go_to_shop():
 	current_level += 1
